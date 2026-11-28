@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-11-29",
+  "slot": "morning",
+  "run_id": "20261129-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-11-29T03:07:34.151136+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Netanyahu Offers Israeli Unity Government With Eisenkot Serving as Premier First",
+      "summary_en": "Caretaker Israeli Prime Minister Benjamin Netanyahu proposed creating a rotating national unity government in which centrist rival Gadi Eisenkot would serve as prime minister first. Eisenkot responded by demanding urgent coalition negotiations within 24 hours to determine whether Netanyahu's Likud party is serious about policy concessions before the December 6 deadline.",
+      "why_en": "Israel's recent election produced no majority for either major bloc, making coalition negotiations vital to avoiding continued government instability.",
+      "sources": [
+        {
+          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Tribunal Rejects Argentina's Bid to Halt Falkland Islands Oil Project",
+      "summary_en": "The UN-backed International Tribunal for the Law of the Sea voted 18-3 to dismiss Argentina's attempt to halt the Sea Lion oil project near the Falkland Islands, concluding it is not the proper forum to address sovereignty disputes. Argentina's President Javier Milei reaffirmed his nation's territorial claim and threatened sanctions against five individuals involved in the venture.",
+      "why_en": "The decision removes an immediate international legal challenge to oil extraction in the Falklands while extending long-running diplomatic friction between Argentina and the UK.",
+      "sources": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "OpenAI Countersues Apple Alleging Theft of Confidential Product Roadmaps",
+      "summary_en": "OpenAI filed a federal countersuit against Apple in California, alleging the tech giant hired away an employee to obtain proprietary plans for future AI-enabled hardware and pressured suppliers against collaborating with OpenAI. Apple denied the allegations, calling the counterclaim an effort to distract from its own existing lawsuit over trade secret theft.",
+      "why_en": "The legal dispute highlights growing friction among major technology companies as generative artificial intelligence expands beyond software into consumer devices.",
+      "sources": [
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "EPA Finds No Lead in Drinking Water After Iowa Explosives Detonation",
+      "summary_en": "The US Environmental Protection Agency announced that testing of 38 public water supplies revealed no elevated lead levels following the military's controlled explosion of nearly five tonnes of lead azide in Middletown, Iowa. The agency is continuing to evaluate thousands of air, soil, and dust samples after court approvals cleared the blast to prevent an uncontrolled detonation.",
+      "why_en": "The results provide initial safety findings after community opposition and legal challenges highlighted significant environmental and health concerns regarding military waste disposal.",
+      "sources": [
+        {
+          "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "New York Celebrates 100th Macy's Thanksgiving Parade After Historic Wind Delay",
+      "summary_en": "The 100th Macy's Thanksgiving Day Parade proceeded through New York City on Saturday after gale-force wind forecasts prompted its first-ever weather postponement from Thursday. The milestone parade featured legacy characters including Felix the Cat and Underdog alongside musical acts and marching bands before large crowds.",
+      "why_en": "The successful run marked a century of one of the United States' most prominent annual holiday traditions following an unprecedented safety delay.",
+      "sources": [
+        {
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261129-morning/carousel_01.jpg",
+        "published/20261129-morning/carousel_02.jpg",
+        "published/20261129-morning/carousel_03.jpg",
+        "published/20261129-morning/carousel_04.jpg",
+        "published/20261129-morning/carousel_05.jpg",
+        "published/20261129-morning/carousel_06.jpg",
+        "published/20261129-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is your morning briefing on major developments across world politics, international law, technology, environment, and culture.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #IsraelPolitics #Falklands #TechNews #OpenAI #Environment #MacysParade",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261129-morning/single_headline.jpg",
+      "caption": "Stay informed with key updates from around the world in our morning briefing for November 29, 2026.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #IsraelPolitics #Falklands #TechNews #OpenAI #Environment #MacysParade",
+      "alt_text": "English-only news graphic: Netanyahu Offers Israeli Unity Government With Eisenkot Serving as Premier First"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
