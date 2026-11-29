@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-11-29",
+  "slot": "evening",
+  "run_id": "20261129-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-11-29T16:49:22.857216+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "POLITICS",
+      "headline_en": "Voting Begins in Spain’s Snap Election as Prime Minister Faces Tight Race",
+      "summary_en": "Polls opened across Spain in a snap general election called early by Socialist Prime Minister Pedro Sánchez following the defeat of housing legislation. Sánchez faces a tight challenge from Alberto Núñez Feijóo’s conservative People’s Party, which could require the backing of the far-right Vox party to secure a governing majority.",
+      "why_en": "The election outcome could alter Spain's approach to living costs and housing while potentially shifting the political balance within national and European governance.",
+      "sources": [
+        {
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "Taiwan Opposition Retains Taipei Mayoralty Despite Losses in Other Key Races",
+      "summary_en": "Chiang Wan-an of the opposition Kuomintang party won re-election as Taipei mayor, defeating ruling Democratic Progressive Party candidate Puma Shen. While the Kuomintang held the capital with a reduced majority, the party experienced losses in other areas, including the central city of Taichung.",
+      "why_en": "The local races serve as a key domestic benchmark of political party support across Taiwan ahead of the presidential election scheduled for 2028.",
+      "sources": [
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "Harsh Winter Could Drive European Energy Prices Higher, Agency Boss Warns",
+      "summary_en": "International Energy Agency head Fatih Birol warned that European energy prices could climb further if the region experiences a harsh winter. Birol noted that wholesale gas costs remain significantly elevated following international conflict, adding that market conditions will depend heavily on the situation surrounding the Strait of Hormuz.",
+      "why_en": "Higher wholesale costs directly drive up household utility bills and create broad economic pressures through increased fuel and production costs.",
+      "sources": [
+        {
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Google Halts Construction of Belgian AI Data Centre Over Planning Dispute",
+      "summary_en": "Google paused the construction of an artificial intelligence data centre in Farciennes, Belgium, after regional authorities stated the work lacked proper permits. The stoppage follows months of litigation after regional officials rejected an application to switch the facility's cooling system to draw water from the River Sambre.",
+      "why_en": "The dispute highlights increasing environmental and regulatory scrutiny surrounding the intense power and water demands of expanding AI infrastructure.",
+      "sources": [
+        {
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Bondi Beach Attack Hero Receives Australia’s Highest Civilian Bravery Award",
+      "summary_en": "Ahmed al-Ahmed received the Cross of Valour, Australia’s highest civilian bravery decoration, for confronting and disarming a gunman during the December 14 mass shooting at Bondi Beach. Governor-General Sam Mostyn commended al-Ahmed for conspicuous courage in circumstances of extreme peril.",
+      "why_en": "The recognition marks the highest level of civilian honours resulting from an attack that led to major national legislative reforms regarding firearms and hate crimes.",
+      "sources": [
+        {
+          "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+          "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261129-evening/carousel_01.jpg",
+        "published/20261129-evening/carousel_02.jpg",
+        "published/20261129-evening/carousel_03.jpg",
+        "published/20261129-evening/carousel_04.jpg",
+        "published/20261129-evening/carousel_05.jpg",
+        "published/20261129-evening/carousel_06.jpg",
+        "published/20261129-evening/carousel_07.jpg"
+      ],
+      "caption": "Here is your evening briefing on key global developments, from major elections in Spain and Taiwan to energy warnings and tech regulation.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss\n\n#WorldNews #Spain #Taiwan #EnergyCrisis #Technology #Australia #GlobalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261129-evening/single_headline.jpg",
+      "caption": "Explore our evening summary covering major international updates across world politics, the global economy, and technology.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss\n\n#WorldNews #Spain #Taiwan #EnergyCrisis #Technology #Australia #GlobalAffairs",
+      "alt_text": "English-only news graphic: Voting Begins in Spain’s Snap Election as Prime Minister Faces Tight Race"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
