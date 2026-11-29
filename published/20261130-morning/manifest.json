@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-11-30",
+  "slot": "morning",
+  "run_id": "20261130-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-11-30T03:08:33.316546+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Netanyahu and Eisenkot End Coalition Talks Without Agreement in Israel",
+      "summary_en": "Israeli opposition leader Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu met for talks in Tel Aviv to bridge differences over forming a government, but Hebrew media reported no further meetings are planned. Eisenkot intends to pursue negotiations within his opposition bloc ahead of a December 6 deadline.",
+      "why_en": "Israel faces continued political deadlock following October elections, with both leaders struggling to assemble a working majority in the 120-seat Knesset.",
+      "sources": [
+        {
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Switzerland Votes to Relax Strict Arms Export Controls in Referendum",
+      "summary_en": "Swiss voters approved a measure easing arms export restrictions with 54.3 percent support, allowing sales to 36 partner countries even during armed conflicts. The reform aims to maintain the competitiveness of the domestic defense sector, though arms transfers to Ukraine remain prohibited under Swiss neutrality.",
+      "why_en": "The vote reflects shifting European defense realities since 2022, balancing Switzerland's long-standing tradition of neutrality against the commercial survival of its arms manufacturing industry.",
+      "sources": [
+        {
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Taiwan Opposition Retains Taipei Mayoralty Despite Losses in Local Elections",
+      "summary_en": "Taipei Mayor Chiang Wan-an of Taiwan's opposition Kuomintang won re-election with nearly 54 percent of the vote, defeating ruling Democratic Progressive Party candidate Puma Shen. While the KMT defended the capital, the party suffered notable defeats elsewhere, including losing control of the central city of Taichung.",
+      "why_en": "The municipal elections serve as an important bellwether for political support and cross-strait policy debates ahead of Taiwan's scheduled 2028 presidential race.",
+      "sources": [
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Over 2,000 Migrants Arrive in Crete Following Weekend Boat Crossings",
+      "summary_en": "Greek officials reported that approximately 2,000 migrants arrived on the island of Crete in small boats from North Africa over the weekend. Local authorities in Heraklion opened emergency shelters as reception infrastructure struggled to accommodate the sudden influx of arrivals.",
+      "why_en": "Greece has recorded over 40,000 migrant arrivals this year, prompting municipal strain and driving European discussions over shared migration and border policies.",
+      "sources": [
+        {
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "IEA Warns European Energy Prices Could Rise Further During Winter",
+      "summary_en": "International Energy Agency Executive Director Fatih Birol warned that European energy bills could experience further increases if winter conditions are severe. Birol noted that wholesale gas and oil prices remain elevated due to ongoing regional conflict and disrupted shipping routes.",
+      "why_en": "Sustained high wholesale energy costs continue to exert severe financial pressure on household budgets and wider economic stability across Europe.",
+      "sources": [
+        {
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261130-morning/carousel_01.jpg",
+        "published/20261130-morning/carousel_02.jpg",
+        "published/20261130-morning/carousel_03.jpg",
+        "published/20261130-morning/carousel_04.jpg",
+        "published/20261130-morning/carousel_05.jpg",
+        "published/20261130-morning/carousel_06.jpg",
+        "published/20261130-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is your morning briefing covering coalition talks in Israel, Swiss defense policy votes, Taiwan local election results, and global energy developments. Share your perspective on today's developments.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Geopolitics #Switzerland #Taiwan #EnergyCrisis #InternationalRelations",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261130-morning/single_headline.jpg",
+      "caption": "Today's briefing highlights major international and economic developments, from Swiss export reforms to migration challenges in the Mediterranean. What are your thoughts on these stories?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Geopolitics #Switzerland #Taiwan #EnergyCrisis #InternationalRelations",
+      "alt_text": "English-only news graphic: Netanyahu and Eisenkot End Coalition Talks Without Agreement in Israel"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
