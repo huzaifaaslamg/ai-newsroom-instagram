@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-11-30",
+  "slot": "evening",
+  "run_id": "20261130-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-11-30T18:24:26.815939+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "POLITICS",
+      "headline_en": "Pedro Sánchez Resigns as Spain's Socialist Leader Following Election Defeat",
+      "summary_en": "Spanish Prime Minister Pedro Sánchez announced he is stepping down as leader of the Spanish Socialist Workers' Party after losing the general election to the conservative People's Party. Sánchez stated he made the decision out of responsibility and party coherence, adding that he will remain acting prime minister until a new government is established.",
+      "why_en": "The departure of Sánchez ends his eight-year tenure leading Spain and paves the way for a right-wing coalition, concluding the term of one of Western Europe's most prominent left-wing leaders.",
+      "sources": [
+        {
+          "title": "Spain’s PM Sanchez resigns as Socialist leader following election defeat",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "North Korea's Kim Jong Un to Make State Visit to China",
+      "summary_en": "North Korean leader Kim Jong Un will travel to China for a state visit following an invitation from President Xi Jinping, according to state media. Kim is scheduled to travel by train across the border, returning to Pyongyang on Thursday, just two weeks before Xi attends the G20 summit in Florida.",
+      "why_en": "The summit marks Kim's first official state visit to China and highlights strategic coordination between Beijing and Pyongyang ahead of planned high-level talks involving the United States.",
+      "sources": [
+        {
+          "title": "Kim Jong Un to visit China, says state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "India Introduces Revised Legislation to Expand Parliamentary Seats by 50 Percent",
+      "summary_en": "India's government has introduced a revised electoral reform bill proposing a 50 percent increase in seats for every state and territory in the lower house of parliament. The legislation also aims to accelerate the implementation of reserving one-third of legislative seats for women by utilizing existing 2011 census figures.",
+      "why_en": "The proposed constitutional reform would reshape India's electoral map and governance structures, attempting to balance population-based representation while easing representation concerns from southern states.",
+      "sources": [
+        {
+          "title": "Modi revives bill to dramatically redraw India's political map",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Households Advised on Fixed Tariffs Ahead of Steep Energy Price Rise",
+      "summary_en": "UK Chancellor John Healey will write to millions of households urging them to consider switching to fixed-rate tariffs ahead of an upcoming 26 percent increase in the energy price cap in January. The sharp increase in the regulatory cap is linked to surging global wholesale gas prices.",
+      "why_en": "The steep rise will add hundreds of pounds to annual household utility bills, intensifying cost-of-living challenges across the United Kingdom during the peak winter heating months.",
+      "sources": [
+        {
+          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Should I fix my energy bill? Four things to consider as prices soar",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "More Than 100 Aftershocks Recorded Following Los Angeles Offshore Earthquake",
+      "summary_en": "Seismologists have recorded over 100 aftershocks following a magnitude 5.0 earthquake centered off the coast of Southern California near Manhattan Beach. The initial tremor shattered windows at Los Angeles International Airport and triggered automated refinery safety systems, though authorities reported no major injuries or severe structural destruction.",
+      "why_en": "The earthquake and sustained seismic activity underscore regional geological vulnerabilities as local authorities simultaneously prepare for incoming severe winter storms along the Pacific coast.",
+      "sources": [
+        {
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261130-evening/carousel_01.jpg",
+        "published/20261130-evening/carousel_02.jpg",
+        "published/20261130-evening/carousel_03.jpg",
+        "published/20261130-evening/carousel_04.jpg",
+        "published/20261130-evening/carousel_05.jpg",
+        "published/20261130-evening/carousel_06.jpg",
+        "published/20261130-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers political transitions in Spain, diplomatic talks between North Korea and China, major legislative proposals in India, rising UK energy costs, and seismic updates from California. What developments are you watching closely?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Politics #Economy #Diplomacy #Science #EnergyNews",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261130-evening/single_headline.jpg",
+      "caption": "An overview of major global developments for 2026-11-30, including international diplomacy, constitutional reform, and economic shifts. Share your perspective on today's events in the comments below.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Politics #Economy #Diplomacy #Science #EnergyNews",
+      "alt_text": "English-only news graphic: Pedro Sánchez Resigns as Spain's Socialist Leader Following Election Defeat"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
