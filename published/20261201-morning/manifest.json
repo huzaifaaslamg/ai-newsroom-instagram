@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-01",
+  "slot": "morning",
+  "run_id": "20261201-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-01T10:44:16.566119+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "North Korean Leader Kim Jong Un Visits China for Historic State Summit",
+      "summary_en": "North Korean leader Kim Jong Un has departed Pyongyang by private train for a two-day state visit to Beijing to meet Chinese President Xi Jinping. According to Chinese and North Korean state media, this is the first state visit to China by a North Korean leader since Kim Il Sung's visit in 1982.",
+      "why_en": "The meeting underscores renewed diplomatic alignment and vital economic ties between Beijing and Pyongyang amid stalled talks between North Korea and the United States.",
+      "sources": [
+        {
+          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "Spain's Right Wing Wins Majority as Prime Minister Pedro Sánchez Resigns",
+      "summary_en": "Spain's conservative People's Party and the right-wing Vox party won a parliamentary majority with over 48 percent of the vote, clearing a path to coalition talks. In response to the defeat, Prime Minister Pedro Sánchez announced his resignation as leader of the Spanish Socialist Workers' Party.",
+      "why_en": "The election outcome marks a major rightward political transition in Spain that could allow Vox into government for the first time, carrying significant implications for broader European policy.",
+      "sources": [
+        {
+          "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "What Spain's election means for Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Former Philippine Leader Duterte Pleads Not Guilty at International Criminal Court",
+      "summary_en": "Former Philippine President Rodrigo Duterte pleaded not guilty to charges of crimes against humanity at the International Criminal Court in The Hague. Prosecutors accuse the 81-year-old of directing and incentivising widespread extrajudicial killings by police and hitmen during his anti-drug campaign.",
+      "why_en": "Duterte is the first Asian leader to face trial at the ICC, representing a critical test of international legal accountability for systematic human rights abuses.",
+      "sources": [
+        {
+          "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Governments in UK and Canada Report Disruptions from AI-Enabled Cyberattacks",
+      "summary_en": "Authorities in the United Kingdom and Canada are responding to cyberattacks reportedly conducted using artificial intelligence tools. While the UK Department for Work and Pensions temporarily paused online public platforms, Canadian officials warned select government services might be halted as security reviews proceed.",
+      "why_en": "The incidents highlight mounting concerns among international policymakers that public administrative infrastructure faces escalating vulnerabilities from sophisticated AI-driven threats.",
+      "sources": [
+        {
+          "title": "DWP cyber attack likely carried out using AI, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Los Angeles Declares Emergency as Life-Threatening Storms and Floods Threaten Region",
+      "summary_en": "Los Angeles Mayor Karen Bass declared a state of emergency and issued mandatory evacuations for wildfire burn scars ahead of a severe winter storm. The National Weather Service warned that excessive rainfall could trigger catastrophic flash floods, rockslides, and debris flows across Southern California.",
+      "why_en": "The extreme weather threat follows recent earthquakes and historic high tides, leaving ground conditions uniquely unstable and thousands of properties at severe risk.",
+      "sources": [
+        {
+          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261201-morning/carousel_01.jpg",
+        "published/20261201-morning/carousel_02.jpg",
+        "published/20261201-morning/carousel_03.jpg",
+        "published/20261201-morning/carousel_04.jpg",
+        "published/20261201-morning/carousel_05.jpg",
+        "published/20261201-morning/carousel_06.jpg",
+        "published/20261201-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers Kim Jong Un's state visit to Beijing, Spain's political shift following election results, former President Duterte's ICC trial, government responses to AI-enabled cyberattacks, and severe weather preparations in Southern California. Which development will have the biggest impact?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #InternationalAffairs #Politics #Technology #CyberSecurity #CurrentEvents",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261201-morning/single_headline.jpg",
+      "caption": "From high-stakes diplomacy in Beijing to judicial proceedings at The Hague and extreme weather in Los Angeles, here are the key global headlines for 1 December 2026. What are your perspectives on today's news?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #InternationalAffairs #Politics #Technology #CyberSecurity #CurrentEvents",
+      "alt_text": "English-only news graphic: North Korean Leader Kim Jong Un Visits China for Historic State Summit"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
