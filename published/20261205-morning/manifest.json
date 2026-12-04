@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-05",
+  "slot": "morning",
+  "run_id": "20261205-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-05T03:27:30.063769+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "ECONOMY",
+      "headline_en": "OECD Lifts Global Growth Forecasts as AI Investment Offsets Energy Pressures",
+      "summary_en": "The OECD raised its global economic growth projections to 3.2% for 2026 and 3.3% for 2027, citing resilient investment and trade linked to artificial intelligence. However, the organization cautioned that higher energy and food costs driven by Middle East conflict are expected to lift G20 consumer inflation to 3.9% in 2026 before easing in subsequent years.",
+      "why_en": "The upgrade indicates that heavy capital spending on emerging technologies is cushioning the global economy against elevated borrowing costs and energy supply disruptions.",
+      "sources": [
+        {
+          "title": "OECD raises global growth forecasts as AI investment cushions energy shock",
+          "url": "https://aa.com.tr/en/economy/oecd-raises-global-growth-forecasts-as-ai-investment-cushions-energy-shock/4147743",
+          "date": "2026-12-04T11:00:00+00:00",
+          "domain": "aa.com.tr",
+          "source_country": "Turkey"
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "WEF Forecasts 11 Million New Climate and Energy Jobs by 2032",
+      "summary_en": "A World Economic Forum report projects that climate and energy developments will generate approximately 11 million new jobs worldwide over the next five years. While total global employment across all sectors is projected to see a net increase of 89 million roles, the study warns that growing training deficits could leave many workers unable to fill newly created positions.",
+      "why_en": "The findings underscore the scale of global labor market restructuring driven by the energy transition and highlight the urgent need for worker reskilling programs.",
+      "sources": [
+        {
+          "title": "Climate , energy sector could create 11 million new jobs globally by 2032 : WEF",
+          "url": "https://www.eco-business.com/news/climate-energy-sector-could-create-11-million-new-jobs-globally-by-2032-wef/",
+          "date": "2026-12-04T11:00:00+00:00",
+          "domain": "eco-business.com",
+          "source_country": "China"
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "US Senate Leader Urges Weekend Funding Deal to Prevent Government Shutdown",
+      "summary_en": "Senate Majority Leader John Thune warned that lawmakers need agreed legislative text by the weekend to pass a federal spending package before funding expires on December 11. Key sticking points in bipartisan negotiations include defense funding levels and proposed restrictions on offensive military operations concerning Iran.",
+      "why_en": "Without a compromise or stopgap spending bill, the federal government faces a partial shutdown shortly before the peak holiday travel season.",
+      "sources": [
+        {
+          "title": "Thune : Congress Needs Funding Deal by Weekend to Avoid Government Shutdown | NewsRadio 740 KTRH",
+          "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown/",
+          "date": "2026-12-04T11:00:00+00:00",
+          "domain": "ktrh.iheart.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "HEALTH",
+      "headline_en": "DEA Finalizes Permanent Rules for Prescribing Controlled Substances via Telemedicine",
+      "summary_en": "The US Drug Enforcement Administration issued a final rule establishing a permanent framework that allows eligible practitioners to prescribe controlled substances via telemedicine without prior in-person evaluations. Taking effect on January 1, 2027, the rule introduces tiered special registrations, audio-video encounter standards, and stricter reporting requirements.",
+      "why_en": "The measure establishes a permanent post-pandemic regulatory standard for remote care, balancing expanded patient access against controls to prevent drug diversion.",
+      "sources": [
+        {
+          "title": "DEA Finalizes Permanent Telemedicine Controlled Substance Rules",
+          "url": "https://natlawreview.com/article/drug-enforcement-administration-finalizes-long-awaited-telemedicine-prescribing",
+          "date": "2026-12-04T11:00:00+00:00",
+          "domain": "natlawreview.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "ECOWAS and EU Meet to Accelerate West African Infrastructure Projects",
+      "summary_en": "Officials from the ECOWAS Commission and the European Union held high-level talks in Abuja to align strategic priorities under the EU Global Gateway framework. The discussions centered on executing regional transport initiatives, including the Abidjan–Lagos Corridor, and strengthening institutional financing mechanisms for digital and energy integration.",
+      "why_en": "The partnership focuses on shifting regional development efforts toward practical implementation to boost trade connectivity and economic cohesion across West Africa.",
+      "sources": [
+        {
+          "title": "ECOWAS COMMISSION AND EUROPEAN UNION HOLD STRATEGIC MEETING TO DEEPEN REGIONAL INFRASTRUCTURE AND GLOBAL GATEWAY PARTNERSHIP",
+          "url": "https://www.ecowas.int/ecowas-commission-and-european-union-hold-strategic-meeting-to-deepen-regional-infrastructure-and-global-gateway-partnership/",
+          "date": "2026-12-04T11:00:00+00:00",
+          "domain": "ecowas.int",
+          "source_country": "Nigeria"
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261205-morning/carousel_01.jpg",
+        "published/20261205-morning/carousel_02.jpg",
+        "published/20261205-morning/carousel_03.jpg",
+        "published/20261205-morning/carousel_04.jpg",
+        "published/20261205-morning/carousel_05.jpg",
+        "published/20261205-morning/carousel_06.jpg",
+        "published/20261205-morning/carousel_07.jpg"
+      ],
+      "caption": "Our morning briefing covers upgraded global growth outlooks, green job projections, US budget talks, permanent telemedicine rules, and West African infrastructure initiatives. Which of these issues matters most to your region?\n\nSources:\n• aa.com.tr: https://aa.com.tr/en/economy/oecd-raises-global-growth-forecasts-as-ai-investment-cushions-energy-shock/4147743\n• eco-business.com: https://www.eco-business.com/news/climate-energy-sector-could-create-11-million-new-jobs-globally-by-2032-wef/\n• ktrh.iheart.com: https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown/\n• natlawreview.com: https://natlawreview.com/article/drug-enforcement-administration-finalizes-long-awaited-telemedicine-prescribing\n• ecowas.int: https://www.ecowas.int/ecowas-commission-and-european-union-hold-strategic-meeting-to-deepen-regional-infrastructure-and-global-gateway-partnership/\n\n#GlobalEconomy #OECD #CleanEnergy #FutureOfJobs #USPolitics #Telehealth #ECOWAS #Infrastructure",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261205-morning/single_headline.jpg",
+      "caption": "Today's briefing looks at the OECD raising growth forecasts, a WEF report on 11 million new energy jobs, and key policy moves across the US and West Africa. What are your thoughts on today's developments?\n\nSources:\n• aa.com.tr: https://aa.com.tr/en/economy/oecd-raises-global-growth-forecasts-as-ai-investment-cushions-energy-shock/4147743\n• eco-business.com: https://www.eco-business.com/news/climate-energy-sector-could-create-11-million-new-jobs-globally-by-2032-wef/\n• ktrh.iheart.com: https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown/\n• natlawreview.com: https://natlawreview.com/article/drug-enforcement-administration-finalizes-long-awaited-telemedicine-prescribing\n• ecowas.int: https://www.ecowas.int/ecowas-commission-and-european-union-hold-strategic-meeting-to-deepen-regional-infrastructure-and-global-gateway-partnership/\n\n#GlobalEconomy #OECD #CleanEnergy #FutureOfJobs #USPolitics #Telehealth #ECOWAS #Infrastructure",
+      "alt_text": "English-only news graphic: OECD Lifts Global Growth Forecasts as AI Investment Offsets Energy Pressures"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
