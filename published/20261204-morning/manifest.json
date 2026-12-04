@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-04",
+  "slot": "morning",
+  "run_id": "20261204-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-04T09:07:57.694326+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "BUSINESS",
+      "headline_en": "Nvidia CEO Testifies AI Chips Smuggled to China",
+      "summary_en": "Nvidia Chief Executive Jensen Huang admitted before US senators that he believes computers carrying the company's advanced artificial intelligence chips have been smuggled into China. Lawmakers questioned Huang during a three-hour hearing covering export controls, his relationship with a woman suspected of ties to Chinese intelligence, and the White House's intervention in his reinstatement as CEO.",
+      "why_en": "Export controls on advanced AI chips are central to US national security strategy and the ongoing technological rivalry between Washington and Beijing.",
+      "sources": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Canada Fast-Track Bill Passes as Climate Targets Lowered",
+      "summary_en": "Canada's House of Commons approved Bill C-39, legislation aimed at speeding up federal approvals for major infrastructure, mining, and energy projects. The vote followed Prime Minister Mark Carney's acknowledgment that the country will miss its 2030 Paris Agreement emissions targets, forecasting a 25 percent reduction instead of 40 to 45 percent, while shifting policy toward investment incentives.",
+      "why_en": "The legislative move reflects a notable shift in Canadian economic and climate policy, altering federal oversight timelines for energy projects amid opposition from environmental and labor groups.",
+      "sources": [
+        {
+          "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Moscow Demands US Release Sanctioned State TV Reporter",
+      "summary_en": "Russia has warned it will pursue reciprocal measures unless the United States frees Channel One correspondent Mikhail Akinchenko, who was detained by the Department of Homeland Security. DHS said Akinchenko violated sanctions by accepting funds from the sanctioned Russian network and is in custody pending deportation proceedings, while Russian officials disputed the legal basis of his detention.",
+      "why_en": "The arrest and Moscow's warning of retaliation heighten friction in US-Russia diplomatic relations and raise the possibility of reciprocal detentions targeting foreign journalists.",
+      "sources": [
+        {
+          "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+          "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Salvadoran Troops Retake Port-au-Prince Facilities From Gangs",
+      "summary_en": "Salvadoran soldiers operating alongside Haitian police and private security contractors secured a coastguard base and power plant in Carrefour, a gang-held suburb southwest of Port-au-Prince. The naval landing forms part of an expanded Salvadoran deployment that began in October, assisting Haitian forces attempting to reclaim territory from heavily armed groups controlling over 80 percent of the capital.",
+      "why_en": "The operation marks an aggressive escalation of foreign security intervention in Haiti amid severe humanitarian instability and widespread gang territorial control.",
+      "sources": [
+        {
+          "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+          "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Billionaire Population Reaches Record High, UBS Reports",
+      "summary_en": "A report by Swiss bank UBS found the global billionaire population reached a record 3,302 individuals, with their combined net worth approaching 20 trillion dollars. The growth, driven largely by public offerings and high valuations across the artificial intelligence sector, shows the United States leading with 1,009 billionaires, followed by mainland China and Germany.",
+      "why_en": "The concentration of wealth in tech-driven markets provides significant data points for debates surrounding global economic growth, corporate valuation trends, and wealth inequality.",
+      "sources": [
+        {
+          "title": "Number of billionaires hits record high, banking giant says",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261204-morning/carousel_01.jpg",
+        "published/20261204-morning/carousel_02.jpg",
+        "published/20261204-morning/carousel_03.jpg",
+        "published/20261204-morning/carousel_04.jpg",
+        "published/20261204-morning/carousel_05.jpg",
+        "published/20261204-morning/carousel_06.jpg",
+        "published/20261204-morning/carousel_07.jpg"
+      ],
+      "caption": "Here are the top international stories for the morning of December 4, 2026, spanning global security, industry, and economic trends. Share your thoughts on today's developments below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TechNews #GlobalAffairs #BusinessNews #InternationalNews #DailyBriefing #Economy",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261204-morning/single_headline.jpg",
+      "caption": "Global news briefing for December 4, 2026, highlighting major diplomatic, political, and business developments worldwide. Which story do you consider the most significant today?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TechNews #GlobalAffairs #BusinessNews #InternationalNews #DailyBriefing #Economy",
+      "alt_text": "English-only news graphic: Nvidia CEO Testifies AI Chips Smuggled to China"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
