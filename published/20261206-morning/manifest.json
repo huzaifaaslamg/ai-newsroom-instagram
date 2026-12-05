@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "run_id": "20261206-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-06T03:16:23.963535+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "POLITICS",
+      "headline_en": "Donald Trump Names UN Envoy Mike Waltz as White House Press Secretary",
+      "summary_en": "US President Donald Trump has named Mike Waltz, the current US ambassador to the United Nations, as the new White House press secretary. Waltz, a former Republican congressman from Florida and retired Green Beret, previously served as national security adviser before moving to the UN post.",
+      "why_en": "The transition puts a seasoned foreign policy figure at the White House podium to represent the administration amid complex international challenges and diplomatic engagements.",
+      "sources": [
+        {
+          "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "OpenAI and Anthropic Discoveries Prompt US Warning Over Encryption Vulnerabilities",
+      "summary_en": "OpenAI and Anthropic announced that tests on unreleased artificial intelligence models independently identified mathematical weaknesses in standard encryption systems. The discoveries led the US National Security Agency to advise organizations to accelerate transitions to post-quantum cryptography, though officials emphasized there is no immediate widespread threat.",
+      "why_en": "The findings underscore concerns that accelerating AI capabilities could detect vulnerabilities in fundamental digital protocols safeguarding sensitive online data and banking systems.",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "MI6 Chief Warns of Escalating Global Conflict and Cyber Threats",
+      "summary_en": "Speaking at the Doha Forum in Qatar, MI6 chief Blaise Metreweli warned that the world faces an escalatory path of contested security and widespread cyber disruption. She also called for greater investment in safety tests prior to releasing advanced artificial intelligence models.",
+      "why_en": "The rare public speech outlines British overseas intelligence assessments regarding modern warfare, diplomatic partnerships in the Gulf, and emerging technological risks.",
+      "sources": [
+        {
+          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Record El Niño Drives Extreme Storms, Drought and Wildfires Globally",
+      "summary_en": "A powerful El Niño in the Pacific has driven intense weather patterns globally, bringing record rainfall and floods to California and South America while aggravating severe drought and peatland wildfires in western Indonesia. Provisional data indicated that global average temperatures in November exceeded 2C above pre-industrial levels.",
+      "why_en": "Tracking the convergence of natural climate oscillations and global warming provides critical insight into the severity of natural disasters affecting infrastructure and public safety.",
+      "sources": [
+        {
+          "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+          "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Demonstrators in Rome Protest New Italian Anti-Semitism Legislation",
+      "summary_en": "More than 1,000 protesters rallied in central Rome against a newly enacted Italian law that incorporates the International Holocaust Remembrance Alliance's definition of anti-Semitism. While authorities introduced the measure to counter rising hate incidents, critics and rights advocates expressed concern that it could curb free speech and advocacy for Palestinian rights.",
+      "why_en": "The march illustrates ongoing civic debates across Europe over balancing anti-discrimination measures with constitutional rights to political expression and peaceful assembly.",
+      "sources": [
+        {
+          "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+          "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261206-morning/carousel_01.jpg",
+        "published/20261206-morning/carousel_02.jpg",
+        "published/20261206-morning/carousel_03.jpg",
+        "published/20261206-morning/carousel_04.jpg",
+        "published/20261206-morning/carousel_05.jpg",
+        "published/20261206-morning/carousel_06.jpg",
+        "published/20261206-morning/carousel_07.jpg"
+      ],
+      "caption": "Explore our morning briefing covering key US political appointments, cybersecurity warnings, international intelligence assessments, climate extremes, and European civic debates.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Politics #Cybersecurity #ArtificialIntelligence #ClimateChange #Diplomacy #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261206-morning/single_headline.jpg",
+      "caption": "A concise look at this morning's verified global developments across diplomacy, security, technology, and climate. We welcome your thoughts.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Politics #Cybersecurity #ArtificialIntelligence #ClimateChange #Diplomacy #NewsBrief",
+      "alt_text": "English-only news graphic: Donald Trump Names UN Envoy Mike Waltz as White House Press Secretary"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
