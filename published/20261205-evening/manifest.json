@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-05",
+  "slot": "evening",
+  "run_id": "20261205-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-05T16:46:51.266342+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Militant Attack on Pakistan Mine Leaves Five Dead and Foreigners Hostage",
+      "summary_en": "At least five people were killed and 14 injured in a militant assault on the Reko Diq copper-gold mining project in Balochistan, Pakistan. Officials reported that approximately two dozen hostages were seized, including Australian and South African nationals, while hundreds were evacuated safely.",
+      "why_en": "The strike targets a major international mining investment in a volatile border region and involves the abduction of multiple foreign personnel.",
+      "sources": [
+        {
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "US Fighter Jet Downs in Strait of Hormuz, Pilot Rescued Safely",
+      "summary_en": "A US Air Force F-16 fighter jet crashed in the Strait of Hormuz after the pilot ejected near Oman and was rescued by an American drone boat. The cause remains under investigation amid heightened military tensions and disputed claims over the incident.",
+      "why_en": "The incident marks a sensitive military escalation in a vital strategic maritime corridor subject to ongoing conflict and trade disruption.",
+      "sources": [
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Trump Defends Nvidia CEO Jensen Huang Following Bipartisan Congressional Scrutiny",
+      "summary_en": "President Donald Trump publicly defended Nvidia CEO Jensen Huang following intensive congressional questioning over chip diversion to China and national security concerns. Nvidia's stock slid as the company delayed its quarterly financial filing to review disclosures and internal control procedures.",
+      "why_en": "Scrutiny of the world's leading AI semiconductor producer involves high-stakes national security export rules, trade relations, and corporate governance.",
+      "sources": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Former US National Security Adviser John Bolton Sentenced to Prison",
+      "summary_en": "Former national security adviser John Bolton was sentenced to six months in prison and fined $2.25 million after pleading guilty to unlawfully retaining classified information. A federal judge cited the need to apply national security clearance standards equally across all ranks.",
+      "why_en": "The rare criminal sentencing of a former cabinet-level national security official sets a legal precedent regarding the handling of sensitive government material.",
+      "sources": [
+        {
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "Donald Trump Names UN Ambassador Mike Waltz as White House Press Secretary",
+      "summary_en": "US Ambassador to the UN Mike Waltz has been appointed as the new White House press secretary, effective 1 January. Waltz, a former congressman and national security adviser, succeeds Katie Zacharia following her brief five-day tenure in the role.",
+      "why_en": "The transition fills a critical White House communications post with a prominent former military officer and senior diplomatic official.",
+      "sources": [
+        {
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261205-evening/carousel_01.jpg",
+        "published/20261205-evening/carousel_02.jpg",
+        "published/20261205-evening/carousel_03.jpg",
+        "published/20261205-evening/carousel_04.jpg",
+        "published/20261205-evening/carousel_05.jpg",
+        "published/20261205-evening/carousel_06.jpg",
+        "published/20261205-evening/carousel_07.jpg"
+      ],
+      "caption": "Here are five key global stories from this evening's briefing, covering developments in international security, diplomacy, and business.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Geopolitics #Pakistan #MiddleEast #TechNews #WhiteHouse",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261205-evening/single_headline.jpg",
+      "caption": "This evening's international news briefing covers security incidents in Balochistan and the Strait of Hormuz, alongside key political and corporate developments.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Geopolitics #Pakistan #MiddleEast #TechNews #WhiteHouse",
+      "alt_text": "English-only news graphic: Militant Attack on Pakistan Mine Leaves Five Dead and Foreigners Hostage"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
