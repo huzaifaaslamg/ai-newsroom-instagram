@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-06",
+  "slot": "evening",
+  "run_id": "20261206-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-06T16:44:03.322725+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "UK Business Secretary Warns Against Legislation Slowing Down Artificial Intelligence Development",
+      "summary_en": "UK Business Secretary Jonathan Reynolds stated that passing laws to slow AI progress would be counterproductive and leave the country cut off from cutting-edge models. He emphasized proper regulation and human oversight over controlling the pace of innovation, while backing domestic data centres.",
+      "why_en": "The comments outline the UK government's stance against calls for an AI training moratorium, aiming to balance safety regulation with economic competitiveness.",
+      "sources": [
+        {
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Marine Le Pen Meets Giorgia Meloni to Pursue Right-Wing European Alliance",
+      "summary_en": "French political leader Marine Le Pen traveled to Rome to meet Italian Prime Minister Giorgia Meloni, seeking to mend strained ties and explore potential alliances ahead of elections in major European nations next year. Significant policy divides persist over European Union budget negotiations and military support for Ukraine.",
+      "why_en": "Closer coordination between prominent right-wing European leaders could influence EU policy direction, budget agreements, and legislative voting blocs.",
+      "sources": [
+        {
+          "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+          "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Roman Kopylov Defeats Israel Adesanya by Unanimous Decision at UFC Fight Night",
+      "summary_en": "Russian middleweight Roman Kopylov secured a unanimous decision victory over former two-time champion Israel Adesanya after stepping in on three days' notice. Kopylov's consistent forward pressure and heavy strikes handed Adesanya his fifth straight defeat and capped a 3-0 campaign in 2026.",
+      "why_en": "The short-notice victory propels Kopylov into the UFC middleweight rankings while extending a prolonged losing streak for the former division champion.",
+      "sources": [
+        {
+          "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronomers Highlight Major Celestial Events and Meteor Showers for Winter Stargazers",
+      "summary_en": "Winter in the northern hemisphere will bring several prominent astronomical events, including a trio of consecutive supermoons starting Christmas Eve, the Geminids and Quadrantids meteor showers, and planetary oppositions for Jupiter and Mars in early 2027 alongside appearances by Comet 2P/Encke.",
+      "why_en": "Long winter nights provide peak conditions for both amateur observers and scientists to track planetary alignments and meteor activity.",
+      "sources": [
+        {
+          "title": "Five celestial events to look out for this winter",
+          "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Scottish Coastal Farm Aims to Revive Homegrown Sustainable Cashmere Production",
+      "summary_en": "A farm on Scotland's Angus coast is working to revive the country's domestic cashmere sector using a herd of about 150 goats originally introduced for wildfire prevention. The venture produces fully traceable fleece and small-batch luxury items in partnership with heritage Scottish textile mills.",
+      "why_en": "The initiative explores whether local, sustainable agriculture can offer an alternative to raw cashmere imports from Asia for luxury garment manufacturing.",
+      "sources": [
+        {
+          "title": "Meet the goats soft-launching Scottish-grown cashmere",
+          "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261206-evening/carousel_01.jpg",
+        "published/20261206-evening/carousel_02.jpg",
+        "published/20261206-evening/carousel_03.jpg",
+        "published/20261206-evening/carousel_04.jpg",
+        "published/20261206-evening/carousel_05.jpg",
+        "published/20261206-evening/carousel_06.jpg",
+        "published/20261206-evening/carousel_07.jpg"
+      ],
+      "caption": "Our evening global briefing covers UK policy on AI development, diplomatic talks in Rome, UFC Fight Night results, winter astronomical highlights, and a Scottish sustainable textile venture. Which development matters most to you?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #Europe #Science #UFC #Business #GlobalAffairs #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261206-evening/single_headline.jpg",
+      "caption": "Catch up on today's key global headlines across technology, politics, science, sports, and business. Share your thoughts on these stories below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #Europe #Science #UFC #Business #GlobalAffairs #NewsBrief",
+      "alt_text": "English-only news graphic: UK Business Secretary Warns Against Legislation Slowing Down Artificial Intelligence Development"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
