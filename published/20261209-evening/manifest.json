@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-09",
+  "slot": "evening",
+  "run_id": "20261209-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-09T21:26:23.022067+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Software Glitch at Amadeus Triggers Flight Cancellations Across Japan",
+      "summary_en": "More than 110 flights were cancelled across Japan after an infrastructure configuration issue at Spanish travel software provider Amadeus disrupted airport boarding and check-in systems. Over 50 airports and around 14,000 passengers were impacted, with Japan Airlines and All Nippon Airways reporting delays before the technical glitch was resolved.",
+      "why_en": "Amadeus provides critical IT infrastructure to more than 400 airlines worldwide, demonstrating how a single technical failure can immediately disrupt global air transit hubs during peak travel periods.",
+      "sources": [
+        {
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "OPEC Plus Faces Strains as Disagreements Delay Output Decisions",
+      "summary_en": "The OPEC Plus oil alliance is confronting internal fractures on its tenth anniversary, following the exit of the United Arab Emirates and demands by Iraq to expand production. Key output decisions have been postponed until June as a global oil surplus looms and non-bloc powers exert greater control over crude pricing.",
+      "why_en": "Internal discord within the world's most prominent oil partnership undermines its collective capacity to manage global crude supply amidst shifting market influence toward the United States and China.",
+      "sources": [
+        {
+          "title": "Does the world still need OPEC?",
+          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Anthropic Introduces Guardrails to Prevent Claude From Cracking Cryptography",
+      "summary_en": "Artificial intelligence company Anthropic has expanded cybersecurity safeguards across several Claude models to prevent the system from being used to compromise digital encryption. The measure follows warnings from Anthropic, OpenAI, and the US National Security Agency regarding rapid AI advancements in mathematics and cryptographic capabilities.",
+      "why_en": "Because critical global digital systems and banking infrastructure depend on complex cryptographic security, developers face mounting pressure to prevent advanced AI models from discovering exploitable vulnerabilities.",
+      "sources": [
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Ancient Ethiopian Elephant Butchery Site Pushes Back Early Tool Use",
+      "summary_en": "Archaeologists in Ethiopia have uncovered evidence of early hominins using stone tools to butcher a massive elephant over 2.5 million years ago, pushing back the timeline for African elephant butchery by more than 500,000 years. Research published in Nature indicates that early human relatives worked collaboratively in groups to process carcasses and fashion stone tools on site.",
+      "why_en": "The discovery offers key evolutionary evidence that cooperative foraging and stone technology were integral to early hominin adaptation and the high-calorie diets necessary to fuel brain development.",
+      "sources": [
+        {
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "English Councils Warn Proposed BBC Household Levy Risks Non-Payment",
+      "summary_en": "The Local Government Association has urged the UK government not to attach a BBC funding levy to council tax bills, warning that collecting a national broadcast fee through local systems risks confusion and higher rates of non-payment. British ministers are evaluating funding alternatives ahead of the BBC charter renewal in 2027.",
+      "why_en": "The debate highlights mounting financial pressure on local authorities and the complex challenge public broadcasters face in securing sustainable funding models in an era dominated by on-demand streaming.",
+      "sources": [
+        {
+          "title": "Councils warn adding BBC levy to council tax could see non-payment rise",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261209-evening/carousel_01.jpg",
+        "published/20261209-evening/carousel_02.jpg",
+        "published/20261209-evening/carousel_03.jpg",
+        "published/20261209-evening/carousel_04.jpg",
+        "published/20261209-evening/carousel_05.jpg",
+        "published/20261209-evening/carousel_06.jpg",
+        "published/20261209-evening/carousel_07.jpg"
+      ],
+      "caption": "This evening's briefing covers an airline software outage in Japan, internal pressures within OPEC Plus, AI safety measures against cyber threats, groundbreaking archaeological discoveries in Ethiopia, and UK broadcasting policy debates. What are your perspectives on these developments?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Aviation #EnergyMarkets #ArtificialIntelligence #Archaeology #GlobalEconomy",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261209-evening/single_headline.jpg",
+      "caption": "Explore today's global news briefing covering technology, energy markets, cybersecurity, archaeology, and governance, and share your perspective on these issues.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Aviation #EnergyMarkets #ArtificialIntelligence #Archaeology #GlobalEconomy",
+      "alt_text": "English-only news graphic: Software Glitch at Amadeus Triggers Flight Cancellations Across Japan"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
