@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-09",
+  "slot": "morning",
+  "run_id": "20261209-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-09T06:16:55.997815+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Far Right Takes Power in German State for First Time Since WWII",
+      "summary_en": "Lawmakers in Germany's eastern state of Saxony-Anhalt elected Alternative for Germany (AfD) leader Ulrich Siegmund as state premier, marking the first time the far right has taken control of a regional government since World War Two. Chancellor Friedrich Merz called the result a profound turning point, as mainstream parties opened inquiries into how five lawmakers broke the long-standing firewall to back Siegmund.",
+      "why_en": "The vote shatters Germany's post-war political consensus against cooperating with the far right and could reshape the country's broader political landscape.",
+      "sources": [
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Nigeria Decentralises Police System to Counter Surging Armed Violence",
+      "summary_en": "Nigerian President Bola Tinubu has signed a constitutional amendment allowing the country's 36 states to establish their own police forces, following unanimous approval from state assemblies. The overhaul is designed to provide localized responses against escalating armed attacks and kidnappings across the country, while federal authorities retain jurisdiction over counterterrorism and national security.",
+      "why_en": "The reform ends decades of centralized policing in Africa's most populous nation, attempting to address severe security threats that have displaced millions.",
+      "sources": [
+        {
+          "title": "Nigeria decentralises police in bid to counter armed violence",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "Acclaimed Comic Book Writer and Artist Frank Miller Dies at 69",
+      "summary_en": "Frank Miller, the influential comic book creator and filmmaker known for groundbreaking works including 'Batman: The Dark Knight Returns', 'Sin City', and '300', died on Sunday at age 69 in New York from atherosclerotic cardiovascular disease. Miller's decades-long career across DC Comics and Marvel revolutionized comic art with gritty noir themes and gave rise to enduring characters such as Elektra.",
+      "why_en": "Miller is widely regarded as one of modern storytelling's most transformative creators, whose hard-boiled style redefined superheroes and profoundly shaped contemporary film adaptations.",
+      "sources": [
+        {
+          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "US Charges Tech Executive with Smuggling Nvidia Chips to China",
+      "summary_en": "The US Department of Justice has charged Chinese executive Shuwei 'Sam' Shao and two server executives with illegally diverting over $2.5 billion worth of Nvidia artificial intelligence chips to China. Operating via Singaporean firm Megaspeed and a firm linked to the Chinese military, the scheme allegedly used dummy servers to circumvent US export bans on cutting-edge computing technology.",
+      "why_en": "The case marks a major enforcement effort by Washington to prevent advanced semiconductor and artificial intelligence hardware from reaching Chinese military-linked entities.",
+      "sources": [
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "UK to Ban Under-16s from Major Social Media Platforms in May",
+      "summary_en": "The UK government announced that children under the age of 16 will be barred from around 200 social media platforms, including TikTok, YouTube, and Instagram, starting 26 May. Culture Secretary Lisa Nandy called the policy an emergency brake to protect children from addictive and persuasive algorithms, with non-compliant companies risking fines of up to 10% of their global turnover.",
+      "why_en": "The measure establishes one of the world's most sweeping national bans on youth access to social media, setting up major operational and legal hurdles for global tech companies.",
+      "sources": [
+        {
+          "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+          "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261209-morning/carousel_01.jpg",
+        "published/20261209-morning/carousel_02.jpg",
+        "published/20261209-morning/carousel_03.jpg",
+        "published/20261209-morning/carousel_04.jpg",
+        "published/20261209-morning/carousel_05.jpg",
+        "published/20261209-morning/carousel_06.jpg",
+        "published/20261209-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is the morning briefing for 9 December 2026, covering major developments in world politics, security, technology, business, and culture. What are your perspectives on today's headlines?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Politics #Technology #Business #Culture",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261209-morning/single_headline.jpg",
+      "caption": "Your global morning briefing for 9 December 2026: key reports on politics, security, technology, and culture. Share your thoughts respectfully below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Politics #Technology #Business #Culture",
+      "alt_text": "English-only news graphic: Far Right Takes Power in German State for First Time Since WWII"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
