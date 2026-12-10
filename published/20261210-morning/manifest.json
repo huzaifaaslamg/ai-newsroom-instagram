@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-10",
+  "slot": "morning",
+  "run_id": "20261210-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-10T10:39:47.609359+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Indian Prime Minister Narendra Modi Begins Multi-Nation Trade Tour",
+      "summary_en": "Indian Prime Minister Narendra Modi is embarking on a four-country visit to the Czech Republic, Canada, the United States, and Belgium to advance bilateral partnerships and conclude major trade deals. The trip includes expected finalisation of an India-European Union trade agreement and negotiations on a comprehensive economic partnership with Canada.",
+      "why_en": "Countries are accelerating efforts to diversify global trade relations and shield their economies against tariff barriers introduced by the United States.",
+      "sources": [
+        {
+          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "US Federal Reserve Hikes Key Interest Rate to Curb Persistent Inflation",
+      "summary_en": "The US Federal Reserve has unanimously raised its benchmark interest rate to between 4% and 4.25%, with officials signalling further increases may follow. Federal Reserve Chair Kevin Warsh stated the hike is necessary to bring annual inflation closer to the central bank's 2% target despite resistance from President Donald Trump.",
+      "why_en": "The rate hike underscores the central bank's institutional independence and prioritises price stability amid persistent inflationary pressures in the world's largest economy.",
+      "sources": [
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Met Office Forecasts 2027 Virtually Certain to Be Hottest Year",
+      "summary_en": "Scientists at the UK Met Office predict that 2027 is virtually certain to become the warmest year on record, with global temperatures expected to average 1.7 degrees Celsius above pre-industrial levels. Researchers attribute the projected surge primarily to greenhouse gas emissions alongside heat released by a powerful El Niño phenomenon.",
+      "why_en": "The projection indicates accelerating global warming that threatens to repeatedly breach the 1.5-degree threshold established by international climate accords.",
+      "sources": [
+        {
+          "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Australian Watchdog Fines TikTok as Youth Social Media Usage Persists",
+      "summary_en": "Australia's online safety regulator has fined TikTok 364,000 Australian dollars for failing to submit required compliance documents under laws barring children under 16 from ten social platforms. An agency survey showed 81% of children aged 10 to 15 still accessed banned platforms six months after restrictions took effect.",
+      "why_en": "The enforcement action and survey results highlight the technical and regulatory challenges governments encounter when trying to restrict youth access to digital services.",
+      "sources": [
+        {
+          "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Ancient Ethiopian Elephant Bones Reveal Dawn of Human Tool Butchery",
+      "summary_en": "Archaeologists working in Ethiopia have discovered fossilised elephant remains butchered with stone tools more than 2.5 million years ago, according to research published in Nature. The findings mark the earliest known evidence of elephant butchery in Africa and suggest early hominins collaborated in groups to process large carcasses.",
+      "why_en": "The discovery pushes back the timeline of hominin megafauna processing by over 500,000 years, providing rare insight into the evolutionary origins of human cooperation and toolmaking.",
+      "sources": [
+        {
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261210-morning/carousel_01.jpg",
+        "published/20261210-morning/carousel_02.jpg",
+        "published/20261210-morning/carousel_03.jpg",
+        "published/20261210-morning/carousel_04.jpg",
+        "published/20261210-morning/carousel_05.jpg",
+        "published/20261210-morning/carousel_06.jpg",
+        "published/20261210-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers global trade diversification, US interest rate decisions, record climate forecasts, social media regulation enforcement, and major archaeological discoveries. What developments are you tracking closest?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalEconomy #FederalReserve #ClimateChange #TechPolicy #Archaeology #InternationalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261210-morning/single_headline.jpg",
+      "caption": "From shifting global economic ties to climate forecasts and digital age regulations, explore key international headlines for December 10, 2026. Share your perspective on today's developments.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalEconomy #FederalReserve #ClimateChange #TechPolicy #Archaeology #InternationalAffairs",
+      "alt_text": "English-only news graphic: Indian Prime Minister Narendra Modi Begins Multi-Nation Trade Tour"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
