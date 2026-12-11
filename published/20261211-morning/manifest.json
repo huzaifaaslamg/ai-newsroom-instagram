@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-11",
+  "slot": "morning",
+  "run_id": "20261211-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-11T12:35:33.383889+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Israeli Prime Minister Gadi Eisenkot Chairs First Cabinet Meeting Following Vote",
+      "summary_en": "Gadi Eisenkot has led his first cabinet meeting after his coalition secured parliamentary approval, winning 58 votes in the Knesset to form a minority government that brings an end to Benjamin Netanyahu's tenure.",
+      "why_en": "The transition establishes a fragile multi-party coalition that plans to focus on diplomatic alliances, internal unity, and inquiries into security procedures.",
+      "sources": [
+        {
+          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Time Magazine Names Anthropic Chief Dario Amodei Person of the Year",
+      "summary_en": "Time magazine has named Anthropic chief executive Dario Amodei its 2026 Person of the Year, citing his central role in the rapid growth of artificial intelligence and his prominent warnings regarding catastrophic risks.",
+      "why_en": "The recognition reflects rising global scrutiny of artificial intelligence systems, commercial valuation surges, and mounting demands for technological safety measures.",
+      "sources": [
+        {
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Narendra Modi Prepares for Canada Visit to Reset Bilateral Relations",
+      "summary_en": "Indian Prime Minister Narendra Modi is traveling to Ottawa for his first visit in more than a decade, as India and Canada seek to rebuild diplomatic and economic ties under Canadian Prime Minister Mark Carney.",
+      "why_en": "The scheduled meetings represent a diplomatic thaw following years of strained bilateral relations, driven by mutual interest in expanding trade resilience.",
+      "sources": [
+        {
+          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+          "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Yemen Government Approves New Telecom Firm with Saudi Investment",
+      "summary_en": "Yemen's internationally recognised government has approved the establishment of a new telecommunications company with $810 million in planned initial investment alongside Saudi partners.",
+      "why_en": "The state-backed project aims to generate independent public revenue and reduce Houthi control over vital national communication networks and surveillance capabilities.",
+      "sources": [
+        {
+          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Researchers Analyse Skeletons Unearthed at Tower of London",
+      "summary_en": "Cardiff University researchers are examining more than 20 skeletons dating from the 11th to 17th centuries discovered at the Tower of London, assessing evidence of manual labor, dental disease, and historical infections.",
+      "why_en": "The excavation provides rare physical insights into the daily lives, health, and working conditions of everyday fortress workers rather than royal figures.",
+      "sources": [
+        {
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261211-morning/carousel_01.jpg",
+        "published/20261211-morning/carousel_02.jpg",
+        "published/20261211-morning/carousel_03.jpg",
+        "published/20261211-morning/carousel_04.jpg",
+        "published/20261211-morning/carousel_05.jpg",
+        "published/20261211-morning/carousel_06.jpg",
+        "published/20261211-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers political transition in Israel, Time's Person of the Year selection, diplomatic shifts between India and Canada, telecoms investment in Yemen, and archaeological work at the Tower of London. Which story stands out most to you?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Israel #ArtificialIntelligence #India #Canada #Yemen #Archaeology",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261211-morning/single_headline.jpg",
+      "caption": "Our morning briefing highlights key international developments across world affairs, artificial intelligence, diplomacy, business, and science. Share your thoughts on today's top stories.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Israel #ArtificialIntelligence #India #Canada #Yemen #Archaeology",
+      "alt_text": "English-only news graphic: Israeli Prime Minister Gadi Eisenkot Chairs First Cabinet Meeting Following Vote"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
