@@ -4,25 +4,48 @@
   "slot": "morning",
   "run_id": "20261212-morning",
   "timezone": "Asia/Karachi",
-  "generated_at": "2026-12-12T00:21:49.774520+05:00",
+  "generated_at": "2026-12-12T12:39:02.991771+05:00",
   "model": "gemini-3.8-flash",
   "stories": [
     {
+      "category": "POLITICS",
+      "headline_en": "US Senate Approves Funding Package to Avert Government Shutdown",
+      "summary_en": "The US Senate approved a stopgap spending package in an 82-14 vote late on Friday, preventing a midnight federal government shutdown. The legislation, which previously passed the House of Representatives, keeps most federal agencies funded until March 19 and now heads to President Donald Trump to be signed into law.",
+      "why_en": "The temporary agreement secures federal operations and military construction through the winter, pushing broader negotiations over long-term spending priorities into early next year.",
+      "sources": [
+        {
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Ryanair and Jet2 Compromised in Cyber Breach Affecting 575,000 Passengers",
+      "summary_en": "Airlines Ryanair and Jet2 confirmed customer information was compromised in a security incident at third-party payment provider Apexx. Ryanair reported that personal data for roughly 500,000 passengers was exposed without payment details being breached, while Jet2 said 75,000 customers had limited data accessed, including 23 who had payment details exposed.",
+      "why_en": "The breach highlights supply-chain risks for major corporations relying on external digital service platforms to handle customer transactions.",
+      "sources": [
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
       "category": "WORLD",
-      "headline_en": "Gadi Eisenkot Becomes Israeli Prime Minister Following Knesset Confidence Vote",
-      "summary_en": "Gadi Eisenkot has taken office as Israel's prime minister after his coalition secured a 58 to 50 confidence vote in parliament, unseating Benjamin Netanyahu. Netanyahu denounced the incoming administration and vowed to lead protests against it, while Eisenkot promised to seek societal unity and investigate the security failures of October 2023.",
-      "why_en": "The transition ends Netanyahu's long-running tenure and establishes a new minority government facing major domestic and international challenges.",
+      "headline_en": "Over 1,400 Myanmar Nationals Arrive in Yangon Following Deportation from Malaysia",
+      "summary_en": "A group of 1,450 Myanmar nationals deported by Malaysia arrived by sea in Yangon on Saturday. Malaysian authorities said the repatriation aimed to reduce overcrowding in immigration holding facilities, while humanitarian agencies and the United Nations expressed concerns that deportees could face safety hazards and forced military conscription.",
+      "why_en": "This marks the second large-scale sea transfer from Malaysia in three months, highlighting ongoing immigration enforcement and humanitarian concerns across Southeast Asia.",
       "sources": [
         {
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "date": "",
-          "domain": "www.bbc.co.uk",
-          "source_country": ""
-        },
-        {
-          "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
-          "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+          "title": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+          "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
           "date": "",
           "domain": "www.aljazeera.com",
           "source_country": ""
@@ -30,21 +53,14 @@
       ]
     },
     {
-      "category": "TECH",
-      "headline_en": "Massive Passport Data Exposure Linked to Flaws in Six Border Systems",
-      "summary_en": "Cybersecurity researcher Eaton Zveare exposed security vulnerabilities in online immigration and border systems across six countries, including Nigeria, Sri Lanka, and Ghana. The flaws potentially gave unauthorized access to travel documentation and visa applications belonging to millions of people, including prominent world leaders and public figures, before the weaknesses were resolved.",
-      "why_en": "The findings highlight widespread digital vulnerabilities in border security infrastructure that can expose personal data and impact international travel systems.",
+      "category": "SPORT",
+      "headline_en": "Anthony Joshua Defeats Tyson Fury on Points to Claim Heavyweight Title",
+      "summary_en": "Anthony Joshua secured a majority decision victory over Tyson Fury in Cardiff to claim the vacant WBA heavyweight title. The long-delayed meeting between the two British boxers concluded after twelve rounds, with Joshua controlling the tempo while Fury struggled to establish sustained offense.",
+      "why_en": "The victory makes Joshua a three-time world heavyweight champion, while the defeat leaves Fury facing difficult choices regarding his competitive boxing future.",
       "sources": [
         {
-          "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
-          "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-          "date": "",
-          "domain": "www.aljazeera.com",
-          "source_country": ""
-        },
-        {
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
           "date": "",
           "domain": "www.bbc.co.uk",
           "source_country": ""
@@ -52,44 +68,14 @@
       ]
     },
     {
-      "category": "ECONOMY",
-      "headline_en": "US House Passes Bipartisan Five-Year Farm and Nutrition Bill",
-      "summary_en": "The US House of Representatives passed a bipartisan five-year farm bill that now advances to the Senate. The legislation funds agricultural and nutrition programmes, permits year-round sales of E15 ethanol fuel, and delays for two years a rule requiring states to pay a share of SNAP food assistance costs.",
-      "why_en": "The measure represents the first comprehensive farm legislation advanced since 2018, providing regulatory stability for farmers and food aid recipients.",
+      "category": "HEALTH",
+      "headline_en": "NHS Scraps Strict Pre-Surgery Water Ban for Patients in England",
+      "summary_en": "England's National Health Service has ended its rule prohibiting surgery patients from drinking water during the two hours prior to an operation. Clinical guidance now permits patients to sip water right up until surgery, with officials stating that proper hydration aids post-operative healing and shortens recovery stays.",
+      "why_en": "The updated policy simplifies pre-operative preparation for millions of patients annually and is designed to improve hospital recovery times.",
       "sources": [
         {
-          "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-          "date": "",
-          "domain": "www.aljazeera.com",
-          "source_country": ""
-        }
-      ]
-    },
-    {
-      "category": "CLIMATE",
-      "headline_en": "Cyclone Kaani Hits Maldives Prompting National Disaster Declaration",
-      "summary_en": "The Maldives declared a state of national disaster after Cyclone Kaani struck south of the capital Male with sustained winds of 65 to 75 mph. Authorities evacuated about 4,000 residents to shelters, suspended water activities, and deployed emergency teams to drain flooding following heavy rains that earlier caused landslides in Sri Lanka.",
-      "why_en": "Severe storms pose acute risks to low-lying island nations, disrupting essential services, coastal protection, and regional tourism.",
-      "sources": [
-        {
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "date": "",
-          "domain": "www.bbc.co.uk",
-          "source_country": ""
-        }
-      ]
-    },
-    {
-      "category": "TECH",
-      "headline_en": "Acorn Computers Co-Founder and IT Pioneer Chris Curry Dies at 80",
-      "summary_en": "British computing pioneer Chris Curry, who co-founded Acorn Computers in 1978, has died at the age of 80. Curry helped develop the widely used BBC Micro computer that introduced computing into classrooms across the UK and established the engineering foundation for the early Arm processor architecture.",
-      "why_en": "Curry's innovations played a foundational role in popularising digital education and creating processor technologies that now power global electronics.",
-      "sources": [
-        {
-          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+          "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
           "date": "",
           "domain": "www.bbc.co.uk",
           "source_country": ""
@@ -108,13 +94,13 @@
         "published/20261212-morning/carousel_06.jpg",
         "published/20261212-morning/carousel_07.jpg"
       ],
-      "caption": "Today's briefing features leadership changes in Israel, vulnerabilities in international immigration systems, US farm legislation, severe weather in the Indian Ocean, and the legacy of a computing pioneer.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss\n\n#WorldNews #GlobalAffairs #CyberSecurity #Politics #Maldives #TechNews #NewsBrief",
+      "caption": "Here is your morning briefing covering legislative funding in the United States, airline cybersecurity issues, migration movements in Asia, sports results, and healthcare updates. Which development do you consider the most significant today?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Politics #CyberSecurity #Health #Sports #Aviation #DailyNews",
       "alt_text": "English-only global news carousel with headlines and summaries."
     },
     "single": {
       "file": "published/20261212-morning/single_headline.jpg",
-      "caption": "Stay informed with this morning's independent briefing on global politics, cybersecurity, agriculture policy, weather emergencies, and technology.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss\n\n#WorldNews #GlobalAffairs #CyberSecurity #Politics #Maldives #TechNews #NewsBrief",
-      "alt_text": "English-only news graphic: Gadi Eisenkot Becomes Israeli Prime Minister Following Knesset Confidence Vote"
+      "caption": "Explore today's morning briefing covering key global news across politics, business, world affairs, sports, and healthcare.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Politics #CyberSecurity #Health #Sports #Aviation #DailyNews",
+      "alt_text": "English-only news graphic: US Senate Approves Funding Package to Avert Government Shutdown"
     }
   },
   "publishing_note": "Preview assets only until Instagram publishing is enabled."
