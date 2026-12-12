@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-12",
+  "slot": "evening",
+  "run_id": "20261212-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-12T22:59:22.114296+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Modi Highlights India's Economic Growth and Space Achievements in Toronto Address",
+      "summary_en": "Speaking to thousands at Toronto's Rogers Centre ahead of bilateral talks in Ottawa, Indian Prime Minister Narendra Modi cited India's 7.9 percent quarterly GDP growth, expansion in solar energy, and space achievements such as the Chandrayaan lunar landing.",
+      "why_en": "The address highlights India's expanding economic and technological profile on the international stage as leadership engages with key diaspora communities abroad.",
+      "sources": [
+        {
+          "title": "PM Modi highlights India growth story in Toronto , cites Chandrayaan success , 7 . 9 per cent GDP growth",
+          "url": "http://www.europesun.com/news/279498889/pm-modi-highlights-india-growth-story-in-toronto-cites-chandrayaan-success-79-per-cent-gdp-growth",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "europesun.com",
+          "source_country": "Russia"
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Crowds Mark First Anniversary of Victoria's Historic Indigenous Treaty in Melbourne",
+      "summary_en": "Thousands gathered at Sir Douglas Nicholls Oval to celebrate the first anniversary of Victoria's treaty with First Nations people, even as the state's new premier reiterated commitments to repeal the legislation within her first 100 days.",
+      "why_en": "Victoria became the first Australian state to enact a treaty with its Indigenous population, and the government's plan to repeal it marks a significant shift in regional policy.",
+      "sources": [
+        {
+          "title": "Treaty is eternal : One year on , crowds gather to celebrate and send message to Wilson",
+          "url": "https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "smh.com.au",
+          "source_country": "Australia"
+        }
+      ]
+    },
+    {
+      "category": "HEALTH",
+      "headline_en": "Waist-to-Height Ratio Improves Accuracy of Obesity Detection Over Standard BMI",
+      "summary_en": "A four-country study of 844,000 adults published in Nature shows that relying solely on Body Mass Index misclassifies obesity, while comparing waist circumference to height helps identify elevated health risks more effectively.",
+      "why_en": "The research reinforces practical medical advice that simple waist-to-height measurements can provide individuals with a clearer picture of metabolic health than scale weight alone.",
+      "sources": [
+        {
+          "title": "NHS GP healthy weight check to do  now  as number on scales  doesnt matter",
+          "url": "https://www.mirror.co.uk/news/health/nhs-gps-healthy-weight-check-37969815",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "mirror.co.uk",
+          "source_country": "United Kingdom"
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "Pop Artist Peter Blake Opens Major Retrospective at London's Pitzhanger Manor",
+      "summary_en": "Pitzhanger Manor & Gallery in London has launched an exhibition featuring more than 150 works by Pop Art pioneer Peter Blake, alongside a faithful recreation of his studio and new site-specific collages and watercolours.",
+      "why_en": "The show highlights the seven-decade career of one of Britain's most prominent pop artists, integrating modern popular culture into historic architectural surroundings.",
+      "sources": [
+        {
+          "title": "Peter Blake at Pitzhanger Manor & Gallery : an eclectic world",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "wallpaper.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "ENTERTAINMENT",
+      "headline_en": "Madison Square Garden Hosts Star-Studded 2026 iHeartRadio Jingle Ball Concert",
+      "summary_en": "The 2026 iHeartRadio Jingle Ball brought major pop acts to New York's Madison Square Garden, featuring festive performances and previews from artists including sombr, Charlie Puth, Hilary Duff, and TOMORROW X TOGETHER.",
+      "why_en": "The annual arena concert marks a central event in the seasonal entertainment calendar ahead of a planned nationwide television special.",
+      "sources": [
+        {
+          "title": "iHeartRadio Z100 Jingle Ball 2026 : Best Moments From Madison Square Garden",
+          "url": "https://sunny99.iheart.com/content/2026-12-11-iheartradio-jingle-ball-2026-all-the-best-moments-from-madison-square-garden/",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "sunny99.iheart.com",
+          "source_country": "United States"
+        },
+        {
+          "title": "TOMORROW X TOGETHER & Yeonjun Tease  Lots Of Surprise On Tour At Jingle Ball",
+          "url": "https://1025thelake.iheart.com/content/2026-12-11-tomorrow-x-together-yeonjun-tease-lots-of-surprises-on-tour-at-jingle-ball/",
+          "date": "2026-12-12T08:30:00+00:00",
+          "domain": "1025thelake.iheart.com",
+          "source_country": "United States"
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261212-evening/carousel_01.jpg",
+        "published/20261212-evening/carousel_02.jpg",
+        "published/20261212-evening/carousel_03.jpg",
+        "published/20261212-evening/carousel_04.jpg",
+        "published/20261212-evening/carousel_05.jpg",
+        "published/20261212-evening/carousel_06.jpg",
+        "published/20261212-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers global diplomacy, state politics in Australia, medical insights on measuring healthy weight, and major cultural events.\n\nSources:\n• europesun.com: http://www.europesun.com/news/279498889/pm-modi-highlights-india-growth-story-in-toronto-cites-chandrayaan-success-79-per-cent-gdp-growth\n• smh.com.au: https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html\n• mirror.co.uk: https://www.mirror.co.uk/news/health/nhs-gps-healthy-weight-check-37969815\n• wallpaper.com: https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review\n• sunny99.iheart.com: https://sunny99.iheart.com/content/2026-12-11-iheartradio-jingle-ball-2026-all-the-best-moments-from-madison-square-garden/\n\n#WorldNews #GlobalAffairs #HealthNews #Economy #Culture #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261212-evening/single_headline.jpg",
+      "caption": "From international diplomacy and Indigenous policy to health research and culture, here are five key stories from December 12, 2026.\n\nSources:\n• europesun.com: http://www.europesun.com/news/279498889/pm-modi-highlights-india-growth-story-in-toronto-cites-chandrayaan-success-79-per-cent-gdp-growth\n• smh.com.au: https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html\n• mirror.co.uk: https://www.mirror.co.uk/news/health/nhs-gps-healthy-weight-check-37969815\n• wallpaper.com: https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review\n• sunny99.iheart.com: https://sunny99.iheart.com/content/2026-12-11-iheartradio-jingle-ball-2026-all-the-best-moments-from-madison-square-garden/\n\n#WorldNews #GlobalAffairs #HealthNews #Economy #Culture #NewsBrief",
+      "alt_text": "English-only news graphic: Modi Highlights India's Economic Growth and Space Achievements in Toronto Address"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
