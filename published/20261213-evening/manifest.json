@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-13",
+  "slot": "evening",
+  "run_id": "20261213-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-13T22:28:36.650982+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "ECONOMY",
+      "headline_en": "Canada and India Conclude Major Trade Negotiations to Cut Bilateral Tariffs",
+      "summary_en": "Canada and India have concluded negotiations on a Comprehensive Economic Partnership Agreement aimed at eliminating or lowering tariffs on 95% of bilateral trade. Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi announced the framework during Modi's official visit, setting a target of 70 billion Canadian dollars in mutual trade by 2030 alongside agreements on energy and security cooperation.",
+      "why_en": "The trade agreement marks a significant diplomatic and economic reset between Ottawa and New Delhi following years of strained bilateral relations.",
+      "sources": [
+        {
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Somalia Relaunches National Airline After 35-Year Absence From Skies",
+      "summary_en": "Somalia has officially revived its national carrier, Somali Airlines, which ceased operations in 1991 following the collapse of the central government. President Hassan Sheikh Mohamud attended the launch ceremony at Mogadishu's Aden Adde International Airport, where officials announced the carrier would initially serve regional routes using two aircraft.",
+      "why_en": "The relaunch is a key milestone in rebuilding Somalia's public infrastructure, enhancing regional transport links, and reconnecting with the Somali diaspora.",
+      "sources": [
+        {
+          "title": "Somalia relaunches national airline after 35-year absence from the skies",
+          "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Geminid Meteor Shower Reaches Peak Activity in Night Sky",
+      "summary_en": "The annual Geminid meteor shower is peaking overnight from 13 to 14 December, capable of producing up to 120 meteors per hour under dark skies after moonset. Unlike most showers that originate from comets, the multi-colored Geminid meteors stem from debris shed by the asteroid 3200 Phaethon vaporizing in Earth's atmosphere.",
+      "why_en": "Regarded as one of the year's most active meteor showers, the Geminids provide astronomers and skygazers valuable observations of rare asteroid-derived debris.",
+      "sources": [
+        {
+          "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Rare Rosser’s Sac Spider Discovered in Wales for First Time",
+      "summary_en": "The rare Rosser’s sac spider, previously recorded in the UK only at Cambridgeshire's Chippenham Fen after being feared extinct, has been discovered in Wales for the first time. The find occurred during a Natural Resources Wales survey at Crymlyn Bog near Swansea, which also identified the first Welsh record of the money spider Entelecara omissa.",
+      "why_en": "The discovery underscores the ecological importance of preserving lowland fen wetlands for supporting rare wildlife biodiversity and peatland conservation.",
+      "sources": [
+        {
+          "title": "Rare species of spider found in Wales for the first time",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "BBC Director General Weighs Funding Options Ahead of Charter Renewal Review",
+      "summary_en": "BBC Director General Matt Brittin noted merit in a universally funded broadcaster while criticizing ideas linking the fee to local council tax. The UK government is preparing a white paper exploring alternatives to the 180-pound annual licence fee before the broadcaster's current charter expires at the end of 2027.",
+      "why_en": "The pending government decision will determine the future funding framework and independence of one of the world's most prominent public media organisations.",
+      "sources": [
+        {
+          "title": "Merit in BBC being funded by everyone but council tax idea 'not great', director general says",
+          "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261213-evening/carousel_01.jpg",
+        "published/20261213-evening/carousel_02.jpg",
+        "published/20261213-evening/carousel_03.jpg",
+        "published/20261213-evening/carousel_04.jpg",
+        "published/20261213-evening/carousel_05.jpg",
+        "published/20261213-evening/carousel_06.jpg",
+        "published/20261213-evening/carousel_07.jpg"
+      ],
+      "caption": "This evening's briefing covers a landmark Canada-India trade deal, Somalia's relaunched national carrier, the peak of the Geminid meteor shower, and conservation findings in Wales. What are your thoughts on today's developments?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Economy #Aviation #Science #Astronomy #Conservation #GlobalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261213-evening/single_headline.jpg",
+      "caption": "A summary of key global stories this evening, from international trade accords to aviation and scientific discoveries. Share your perspectives on today's news.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Economy #Aviation #Science #Astronomy #Conservation #GlobalAffairs",
+      "alt_text": "English-only news graphic: Canada and India Conclude Major Trade Negotiations to Cut Bilateral Tariffs"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
