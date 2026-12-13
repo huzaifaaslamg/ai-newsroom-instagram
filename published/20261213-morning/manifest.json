@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-13",
+  "slot": "morning",
+  "run_id": "20261213-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-13T10:55:54.347079+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Deadly Explosions at Serbian Explosives Factory Injure Over 1,700 People",
+      "summary_en": "A series of powerful explosions ripped through the Prva Iskra explosives factory in Barič near Belgrade, killing at least 11 people and injuring more than 1,700, according to local officials. The overnight blasts damaged surrounding residential areas, prompted a state of emergency, and led to the evacuation of most of the town's residents.",
+      "why_en": "The disaster caused significant casualties, severe infrastructural damage equivalent to a minor earthquake, and an extensive emergency response near Serbia's capital.",
+      "sources": [
+        {
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Haiti Evacuates Thousands From Port City as Forces Clash With Gangs",
+      "summary_en": "Haitian authorities have evacuated thousands of civilians by boat from Carrefour, a crucial crossroads city near Port-au-Prince, amid armed clashes between security forces and local gangs. Displaced families are being moved toward temporary shelters in Léogâne as fighting disrupts access to food and clean water.",
+      "why_en": "The operation highlights escalating humanitarian distress and mass displacement in Haiti as international personnel and domestic forces attempt to dislodge armed groups.",
+      "sources": [
+        {
+          "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+          "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Ryanair and Jet2 Passenger Data Compromised in Third-Party Payment Breach",
+      "summary_en": "European airlines Ryanair and Jet2 confirmed customer information was compromised following a cybersecurity incident at third-party payment provider Apexx. Ryanair reported that contact and booking details for approximately 500,000 customers were exposed without payment data being accessed, while Jet2 said 75,000 customers were affected.",
+      "why_en": "The incident underscores growing digital vulnerabilities and supply-chain exposure across international commercial aviation and retail payment platforms.",
+      "sources": [
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "South Africa Probes How Teenager Boarded Hong Kong Flight Without Checks",
+      "summary_en": "Aviation officials in South Africa are investigating how an unaccompanied 16-year-old bypassed check-in and boarding controls at Johannesburg's OR Tambo International Airport to board a flight to Hong Kong on December 5. The teenager was intercepted upon arrival, returned to South Africa, and an airport worker has been suspended.",
+      "why_en": "The security lapse has triggered scrutiny over airport access protocols at one of Africa's primary international aviation hubs ahead of the busy holiday period.",
+      "sources": [
+        {
+          "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+          "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Escaped Bengal Tiger Recaptured Alive After Weeklong Hunt in Southern India",
+      "summary_en": "A 12-year-old male Bengal tiger that escaped from a rescue and rehabilitation facility near Chennai has been captured alive and healthy after a weeklong operation. Forest authorities in Tamil Nadu tracked the predator using camera traps, thermal drones, and trained elephants, prompting plans to upgrade perimeter security.",
+      "why_en": "The capture concludes an intensive multi-agency search that shuttered schools and raised safety concerns across communities neighboring the reserve.",
+      "sources": [
+        {
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261213-morning/carousel_01.jpg",
+        "published/20261213-morning/carousel_02.jpg",
+        "published/20261213-morning/carousel_03.jpg",
+        "published/20261213-morning/carousel_04.jpg",
+        "published/20261213-morning/carousel_05.jpg",
+        "published/20261213-morning/carousel_06.jpg",
+        "published/20261213-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers an industrial explosion in Serbia, humanitarian evacuations in Haiti, aviation and cybersecurity investigations, and wildlife tracking in India. Which development are you following closest?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Serbia #Haiti #AviationSecurity #CyberSecurity #Wildlife #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261213-morning/single_headline.jpg",
+      "caption": "From industrial disasters and international security probes to corporate data breaches, here is a concise look at key developments shaping world affairs this morning.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Serbia #Haiti #AviationSecurity #CyberSecurity #Wildlife #NewsBrief",
+      "alt_text": "English-only news graphic: Deadly Explosions at Serbian Explosives Factory Injure Over 1,700 People"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
