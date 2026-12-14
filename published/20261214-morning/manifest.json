@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-14",
+  "slot": "morning",
+  "run_id": "20261214-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-14T10:38:15.120428+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Australia Urges AI Oversight Following Escalating Cyberattacks",
+      "summary_en": "Australian Prime Minister Anthony Albanese met with the chief executives of OpenAI, Anthropic, and Alphabet on the sidelines of the G20 summit in Florida, calling for robust human oversight of artificial intelligence. The talks follow widespread cyberattacks targeting Australian companies, financial institutions, and government bodies.",
+      "why_en": "The high-level discussions underscore rising global concern over automated cyber threats and the race between state authorities and advanced technology firms to secure critical infrastructure.",
+      "sources": [
+        {
+          "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "BP Agrees $3.6bn Sale to Exit UK North Sea After Decades",
+      "summary_en": "Energy giant BP has announced a $3.6bn agreement to sell its remaining North Sea assets to Serica Energy, concluding more than 60 years of extraction in UK waters. The sale involves five production hubs and approximately 1,100 personnel, pending regulatory approval.",
+      "why_en": "The divestment represents a significant strategic pivot for BP toward other global markets, while prompting wider domestic debate over energy security and fossil fuel policy.",
+      "sources": [
+        {
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "UK Prime Minister Vows to Challenge Putin During Remote G20 Appearance",
+      "summary_en": "UK Prime Minister Andy Burnham stated he will stay in the room to directly confront Russian President Vladimir Putin if he participates remotely at the G20 summit in Miami. Burnham dismissed walkout boycotts as symbolic gestures, affirming Britain's continued support for Ukraine.",
+      "why_en": "The stance illustrates tensions at the summit over diplomatic protocol, ongoing conflict diplomacy, and the presence of Russian leadership in multilateral forums.",
+      "sources": [
+        {
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "European Space Agency Debates Multibillion-Euro Push for Launch Independence",
+      "summary_en": "Ministers meeting in Rome are considering a proposal by European Space Agency head Josef Aschbacher to develop independent European crewed launch capabilities. The proposal comes after shifting US mission priorities left European hardware, including a Mars orbiter module, grounded without a flight path.",
+      "why_en": "The outcome will shape Europe's geopolitical autonomy in space exploration and determine the balance of public funding between human spaceflight and scientific research.",
+      "sources": [
+        {
+          "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Geminid Meteor Shower Peaks With Bright Trails Across Night Skies",
+      "summary_en": "The annual Geminid meteor shower peaked overnight, offering skygazers up to 120 meteors per hour under favourable conditions. Unlike most showers formed by cometary dust, the Geminids stem from debris shed by asteroid 3200 Phaethon, creating distinctive multicoloured trails as particles vaporise in Earth's atmosphere.",
+      "why_en": "The event represents one of the year's most prolific meteor displays and provides researchers with valuable data on the physical properties of rocky celestial bodies.",
+      "sources": [
+        {
+          "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261214-morning/carousel_01.jpg",
+        "published/20261214-morning/carousel_02.jpg",
+        "published/20261214-morning/carousel_03.jpg",
+        "published/20261214-morning/carousel_04.jpg",
+        "published/20261214-morning/carousel_05.jpg",
+        "published/20261214-morning/carousel_06.jpg",
+        "published/20261214-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers global diplomacy at the G20, energy industry transitions, major space policy debates, and astronomical events.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #G20 #ArtificialIntelligence #EnergyTransition #SpaceExploration #ScienceNews #GlobalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261214-morning/single_headline.jpg",
+      "caption": "Key developments today include international calls for AI safeguards at the G20, BP's North Sea exit, and European space policy deliberations.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #G20 #ArtificialIntelligence #EnergyTransition #SpaceExploration #ScienceNews #GlobalAffairs",
+      "alt_text": "English-only news graphic: Australia Urges AI Oversight Following Escalating Cyberattacks"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
