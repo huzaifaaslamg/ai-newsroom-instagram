@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-16",
+  "slot": "morning",
+  "run_id": "20261216-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-16T03:55:34.932204+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Trump Expands Asia-Europe Trade Route Bypassing Russia at G20",
+      "summary_en": "Leaders of the United States, Armenia, Azerbaijan, Kazakhstan, Uzbekistan, and Turkey signed a declaration at the G20 summit in Miami to expand the Trump Route for International Peace and Prosperity corridor. The project aims to build a 42-kilometre transit link across southern Armenia connecting Central Asia to Europe via Turkey.",
+      "why_en": "The trade corridor represents an effort by Washington to expand its strategic footprint in Central Asia and provide regional economies an export pathway that bypasses Russia and Iran.",
+      "sources": [
+        {
+          "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+          "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "European Union Approves Full Rollout of Tesla Assisted Driving System",
+      "summary_en": "European Union member governments have approved Tesla's assisted driving system for deployment across the entire bloc, permitting vehicles to steer, accelerate, and brake under driver supervision. The decision expands availability from 12 countries, although road safety groups voiced concerns over potential driver complacency.",
+      "why_en": "The authorization clears the way for commercial expansion of supervised autonomous driving across EU roads while reigniting debates over vehicle safety standards.",
+      "sources": [
+        {
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "European Ministers Vote to Develop Independent Astronaut Space Programme",
+      "summary_en": "European ministers voted to authorize plans for an independent human spaceflight initiative that could allow the European Space Agency to send astronauts and heavy cargo into orbit and toward the Moon on European rockets. A final funding decision on the proposed 10-billion-euro plan will take place in two years.",
+      "why_en": "The move is designed to reduce Europe's dependence on NASA and commercial US launchers following the cancellation of several joint space exploration projects.",
+      "sources": [
+        {
+          "title": "Europe votes to develop independent astronaut programme",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "UK Financial Watchdog Scraps Industry-Wide Car Finance Redress Scheme",
+      "summary_en": "The UK Financial Conduct Authority has dropped plans for an industry-wide compensation scheme for mis-sold car finance agreements, which affects an estimated 19 million complaints. The regulator will instead instruct 111 individual lenders to formulate their own consumer compensation agreements.",
+      "why_en": "Scrapping the centralized redress process risks prolonging resolution times and causing inconsistent compensation payouts for millions of affected motorists.",
+      "sources": [
+        {
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Wales Set to Miss 2030 Legally Binding Emissions Reduction Targets",
+      "summary_en": "A new carbon budget published by the Welsh government indicates Wales is projected to reduce greenhouse gas emissions by 50.5% by 2030, missing its statutory 63% target. First Minister Rhun ap Iorwerth called for urgent collaboration and increased infrastructure funding from the UK government.",
+      "why_en": "Achieving deeper emission cuts requires complex reforms in domestic heating, transport, and heavy industry, highlighting friction over shared fiscal and regulatory responsibilities.",
+      "sources": [
+        {
+          "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+          "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261216-morning/carousel_01.jpg",
+        "published/20261216-morning/carousel_02.jpg",
+        "published/20261216-morning/carousel_03.jpg",
+        "published/20261216-morning/carousel_04.jpg",
+        "published/20261216-morning/carousel_05.jpg",
+        "published/20261216-morning/carousel_06.jpg",
+        "published/20261216-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's global briefing covers major developments in international trade corridors, automated vehicle regulation, European space exploration, financial redress, and climate policy. Which story matters most to you? Share your perspective.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Technology #SpaceExploration #BusinessNews #ClimateAction #Automotive #TradePolicy",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261216-morning/single_headline.jpg",
+      "caption": "From high-stakes trade agreements at the G20 to new space and technology policies in Europe, explore today's key international news developments. Join the discussion below.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Technology #SpaceExploration #BusinessNews #ClimateAction #Automotive #TradePolicy",
+      "alt_text": "English-only news graphic: Trump Expands Asia-Europe Trade Route Bypassing Russia at G20"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
