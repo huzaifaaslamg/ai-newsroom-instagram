@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-15",
+  "slot": "evening",
+  "run_id": "20261215-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-15T16:58:32.093028+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Trump and Xi Meet at G20 Amid Fragile Trade Truce",
+      "summary_en": "US President Donald Trump and Chinese President Xi Jinping are holding their fourth meeting this year on the sidelines of the G20 summit in Miami. The discussions come ahead of a January 10 expiration date for their bilateral trade truce, while major disagreements persist over tariffs, advanced artificial intelligence chips, and rare earth export controls.",
+      "why_en": "Direct talks between the world's two largest economies aim to maintain a fragile detente and prevent renewed tariff escalations that could disrupt global supply chains.",
+      "sources": [
+        {
+          "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "UK Watchdog Drops Industry-Wide Car Finance Redress Scheme",
+      "summary_en": "The UK Financial Conduct Authority has abandoned its planned collective compensation scheme for drivers mis-sold car loans with discretionary commission arrangements following legal challenges. The regulator will now work directly with lenders on a firm-by-firm basis, acknowledging the shift could cause additional delays for consumers seeking payouts.",
+      "why_en": "The decision affects approximately 19 million complaints and billions of pounds in potential compensation, shifting the burden toward individual claims and ombudsman reviews.",
+      "sources": [
+        {
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "UK Prime Minister Warns of Looming Dangerous Artificial Intelligence Incidents",
+      "summary_en": "Speaking on the sidelines of the G20 summit in Miami, UK Prime Minister Andy Burnham warned that the world could be weeks away from a dangerous artificial intelligence incident. Following meetings with major tech leaders, Burnham advocated for global guardrails, mandatory breach reporting, and independent expert evaluations to ensure humans remain in control.",
+      "why_en": "The intervention reflects mounting international concern over risks such as major cyber-attacks and automated infrastructure disruption as governments debate regulatory standards.",
+      "sources": [
+        {
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Real Wage Growth Stagnates as Inflation Rises to 3.6 Percent",
+      "summary_en": "Official data from the Office for National Statistics showed UK regular earnings growth slowed to 3.4% in the three months to October, failing to outpace price rises for the first time in over three years. With inflation reaching 3.6% amid elevated energy costs, real incomes remained unchanged as the wider labor market cooled slightly.",
+      "why_en": "The stall in purchasing power puts renewed pressure on household finances and will heavily influence upcoming interest rate deliberations by the Bank of England.",
+      "sources": [
+        {
+          "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Wales Unveils New Five-Year Carbon Budget to Reach Net Zero",
+      "summary_en": "The Welsh government is presenting its third five-year carbon budget, aiming to reach net-zero greenhouse gas emissions by 2040, a decade ahead of broader UK targets. First Minister Rhun ap Iorwerth stated that achieving the ambitious reductions will require urgent action across transport, home heating, and land use, alongside coordinated funding from Westminster.",
+      "why_en": "After early emissions cuts driven by closing heavy industrial sites, meeting future targets will demand significant structural adjustments for households, agriculture, and public infrastructure.",
+      "sources": [
+        {
+          "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+          "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261215-evening/carousel_01.jpg",
+        "published/20261215-evening/carousel_02.jpg",
+        "published/20261215-evening/carousel_03.jpg",
+        "published/20261215-evening/carousel_04.jpg",
+        "published/20261215-evening/carousel_05.jpg",
+        "published/20261215-evening/carousel_06.jpg",
+        "published/20261215-evening/carousel_07.jpg"
+      ],
+      "caption": "Here is the evening briefing for 2026-12-15, covering G20 diplomacy, financial regulatory shifts, artificial intelligence warnings, economic indicators, and climate policy.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss\n\n#WorldNews #G20 #Economy #Business #Technology #Climate #UKNews #GlobalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261215-evening/single_headline.jpg",
+      "caption": "Today's briefing highlights the latest Trump-Xi G20 talks, changes to UK car finance compensation, AI safety warnings, wage data, and climate plans. Share your perspectives on these developments.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss\n\n#WorldNews #G20 #Economy #Business #Technology #Climate #UKNews #GlobalAffairs",
+      "alt_text": "English-only news graphic: Trump and Xi Meet at G20 Amid Fragile Trade Truce"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
