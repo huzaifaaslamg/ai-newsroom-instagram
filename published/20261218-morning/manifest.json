@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-18",
+  "slot": "morning",
+  "run_id": "20261218-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-18T00:42:05.640379+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECH",
+      "headline_en": "European Union Fines TikTok €1.9bn Over Addictive Platform Design",
+      "summary_en": "The European Commission has fined TikTok €1.91bn under the Digital Services Act, stating that features like infinite scroll and autoplay encourage compulsive use and fail to protect users. Regulators gave the company until May 2027 to implement an action plan removing addictive design elements, though TikTok announced plans to appeal the decision.",
+      "why_en": "The decision marks the EU's largest tech penalty under the Digital Services Act and establishes a major regulatory precedent shifting the legal burden of digital safety from consumers to platform designers.",
+      "sources": [
+        {
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "US House Approves Long-Term Ban on Chinese Automobiles",
+      "summary_en": "The US House of Representatives approved legislation on a 405-7 vote to bar Chinese passenger vehicles until at least 2042 over national security and domestic manufacturing concerns. The bill, which passed the Senate unanimously and also bans vehicles from Russia, Iran, and North Korea, now heads to President Donald Trump.",
+      "why_en": "If enacted, the measure could exclude Chinese electric and commercial vehicle manufacturers from the profitable US automotive market for a generation, significantly altering global trade flows.",
+      "sources": [
+        {
+          "title": "US House votes to approve Chinese car ban, sends to Trump",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "UN Climate Fund Approves Initial $84m Payouts to Five Vulnerable Nations",
+      "summary_en": "The Fund for Responding to Loss and Damage has approved its first funding tranche, allocating nearly $84m to Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu. The resources will support recovery efforts from severe weather events, flooding, and ongoing climate damage across frontline developing countries.",
+      "why_en": "The approvals represent the first operational disbursements from the landmark fund created in 2022 to provide financial assistance to nations disproportionately impacted by climate destruction.",
+      "sources": [
+        {
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "Bank of England Holds Interest Rates at 4% in Narrow Vote",
+      "summary_en": "The Bank of England's Monetary Policy Committee voted 5-4 to hold its key interest rate at 4%, diverging from recent hikes by the European Central Bank and the US Federal Reserve. Governor Andrew Bailey cited easing price pressures, with inflation remaining at 3.6% in November, while policymakers cautioned a rate hike remains possible in February.",
+      "why_en": "The knife-edge decision highlights persistent division among central bankers balancing inflation risks linked to energy costs against the broader strain of high borrowing rates on consumers and businesses.",
+      "sources": [
+        {
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "UK Prime Minister Proposes Scrapping House of Lords for Elected Senate",
+      "summary_en": "UK Prime Minister Andy Burnham has unveiled a 10-year policy blueprint that includes plans to abolish the 792-member House of Lords and replace it with a smaller, indirectly elected Senate of the Nations and Regions before 2030. The proposed constitutional change has sparked immediate pushback from peers and discussions with Buckingham Palace.",
+      "why_en": "If passed into law, the reform would dismantle centuries of parliamentary convention by eliminating Britain's unelected upper legislative chamber in favor of regional representation.",
+      "sources": [
+        {
+          "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+          "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+          "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "What's in the prime minister's 10-year plan?",
+          "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261218-morning/carousel_01.jpg",
+        "published/20261218-morning/carousel_02.jpg",
+        "published/20261218-morning/carousel_03.jpg",
+        "published/20261218-morning/carousel_04.jpg",
+        "published/20261218-morning/carousel_05.jpg",
+        "published/20261218-morning/carousel_06.jpg",
+        "published/20261218-morning/carousel_07.jpg"
+      ],
+      "caption": "Morning briefing for 18 December 2026: Key international updates spanning major tech regulation, global trade legislation, climate fund disbursements, monetary policy, and political reform.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #GlobalTrade #ClimateFinance #Economy #Politics",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261218-morning/single_headline.jpg",
+      "caption": "Today's global briefing covers landmark EU tech penalties, US auto restrictions, the first UN climate loss payouts, central bank moves, and UK constitutional proposals.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #GlobalTrade #ClimateFinance #Economy #Politics",
+      "alt_text": "English-only news graphic: European Union Fines TikTok €1.9bn Over Addictive Platform Design"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
