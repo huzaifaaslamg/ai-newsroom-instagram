@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-20",
+  "slot": "morning",
+  "run_id": "20261220-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-20T00:04:58.113820+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "China Scraps Dune: Part Three Premiere Amid Costume Controversy",
+      "summary_en": "Advance screenings and the Chinese premiere of 'Dune: Part Three' have been cancelled following remarks by costume designer Jacqueline West, who stated that a robe worn by actor Timothée Chalamet was inspired by the Dalai Lama. Regulators reportedly instructed cinemas to cancel early events, though tickets for the wider nationwide release on December 31 remain listed.",
+      "why_en": "China is the world's second-largest box office market and crucial to major Hollywood franchises, but foreign media faces stringent political vetting, particularly regarding Tibet and the Dalai Lama.",
+      "sources": [
+        {
+          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+          "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "LAW",
+      "headline_en": "Luigi Mangione Sentenced to Over 35 Years for Stalking Healthcare Executive",
+      "summary_en": "Luigi Mangione has been sentenced in New York federal court to 35 years and five months in prison after pleading guilty to stalking charges linked to the 2024 killing of UnitedHealthcare executive Brian Thompson. The judge described the shooting as an assassination, while Mangione apologised to the victim's family during the hearing. He still faces a state murder trial scheduled for February.",
+      "why_en": "The case concluded a high-profile federal prosecution that drew international attention to ideological violence and public anger surrounding the United States healthcare system.",
+      "sources": [
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Sydney Selected to Host Prince William's Earthshot Prize in 2027",
+      "summary_en": "Sydney has been chosen to host the 2027 Earthshot Prize ceremony, marking the first time the environmental awards founded by Prince William will take place in the Pacific region. The initiative awards five £1 million grants annually to projects developing scalable innovations for ecological challenges, ranging from ocean restoration to emissions reduction.",
+      "why_en": "The selection highlights climate and conservation initiatives across Australia and Pacific island nations, regions facing acute threats from climate change and biodiversity loss.",
+      "sources": [
+        {
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SOCIETY",
+      "headline_en": "Federal Food Stamp Cuts Strain Food Charities in Washington",
+      "summary_en": "Charitable food pantries in Washington, D.C., are reporting record demand as federal reductions to the Supplemental Nutrition Assistance Program take hold under legislation enacted in 2025. Data indicates that nationwide SNAP enrolment fell by roughly six million people between mid-2025 and late 2026, leaving local organizations struggling to assist families affected by high food and living costs.",
+      "why_en": "The multi-year reduction of over $186 billion in federal nutrition support is shifting the burden of basic food relief directly onto local non-profit groups.",
+      "sources": [
+        {
+          "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+          "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "Tourism Drops in Mexico's Tulum Following Pandemic-Era Luxury Boom",
+      "summary_en": "The resort town of Tulum on Mexico's Caribbean coast is undergoing an economic slump after rapid growth during the pandemic. Local industry representatives estimate that about 1,000 restaurants have closed over the past year, while airport arrivals have dropped significantly due to high costs, crime concerns, and seasonal blooms of sargassum seaweed along beaches.",
+      "why_en": "The downturn highlights the economic instability that can follow rapid, speculative tourism booms, as well as the environmental pressures threatening popular coastal destinations.",
+      "sources": [
+        {
+          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261220-morning/carousel_01.jpg",
+        "published/20261220-morning/carousel_02.jpg",
+        "published/20261220-morning/carousel_03.jpg",
+        "published/20261220-morning/carousel_04.jpg",
+        "published/20261220-morning/carousel_05.jpg",
+        "published/20261220-morning/carousel_06.jpg",
+        "published/20261220-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers China's cancellation of the Dune premiere, the federal sentencing of Luigi Mangione, Sydney's selection for the 2027 Earthshot Prize, rising food aid strain in Washington, and an economic slump in Tulum, Mexico. What are your perspectives on these developments?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Dune #EarthshotPrize #Tulum #USNews #Economy #Environment",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261220-morning/single_headline.jpg",
+      "caption": "A review of today's key global developments, spanning culture, environmental innovation, legal rulings, and shifting economic conditions. Share your thoughts respectfully below.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Dune #EarthshotPrize #Tulum #USNews #Economy #Environment",
+      "alt_text": "English-only news graphic: China Scraps Dune: Part Three Premiere Amid Costume Controversy"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
