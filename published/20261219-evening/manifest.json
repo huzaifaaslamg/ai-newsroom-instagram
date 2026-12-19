@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-19",
+  "slot": "evening",
+  "run_id": "20261219-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-19T14:03:24.484426+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US Orders Potential Deportation of Thousands of Somali Refugees",
+      "summary_en": "The US State Department has issued an order allowing authorities to begin deportation proceedings against more than 4,400 Somali refugees who lack permanent resident status, citing national security concerns. Refugee advocacy organizations criticized the move, noting that affected individuals had undergone rigorous federal security vetting and were experiencing administrative delays on their green card applications.",
+      "why_en": "The policy directive marks a major escalation in immigration enforcement targeting humanitarian residents who have not yet secured permanent legal status.",
+      "sources": [
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "US Lawmakers Accuse White House of Bypassing Congress on Arms Sales",
+      "summary_en": "Senior Democratic lawmakers have criticized the White House for notifying Congress during the holiday recess of $7.7 billion in foreign weapons sales across four countries, including a reported $6 billion package for Israel. Committee leaders Jeanne Shaheen and Gregory Meeks argued the move skirts standard informal congressional oversight for transfers of heavy munitions.",
+      "why_en": "The procedural maneuver leaves members of Congress with limited recourse to debate or hold up major international arms agreements before January.",
+      "sources": [
+        {
+          "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "LAW",
+      "headline_en": "Luigi Mangione Sentenced to 35 Years Over Healthcare Executive Killing",
+      "summary_en": "A federal judge in New York sentenced 28-year-old Luigi Mangione to more than 35 years in prison following his guilty plea to stalking charges in the 2024 killing of UnitedHealthcare executive Brian Thompson. During the hearing, Mangione expressed remorse to the Thompson family, while prosecutors and the judge firmly rejected the use of violence to promote ideological causes.",
+      "why_en": "The ruling concludes the federal case arising from a high-profile killing that sparked widespread debate over the US healthcare industry, with state murder charges still pending.",
+      "sources": [
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "China Cancels Premiere and Advance Screenings of Dune: Part Three",
+      "summary_en": "Film organizers and theaters across China have cancelled the Beijing premiere and advance preview screenings of Dune: Part Three, issuing refunds to ticket buyers ahead of the official late December release. The abrupt cancellation followed reports highlighting comments made by the production's costume designer regarding inspirations drawn from the Dalai Lama.",
+      "why_en": "The disruption underscores the sensitive regulatory landscape and strict content scrutiny foreign films navigate to access the Chinese theatrical market.",
+      "sources": [
+        {
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Bayern Munich Beats Werder Bremen to Move Second in Bundesliga",
+      "summary_en": "Bayern Munich rebounded from two straight defeats with a 2-0 win over Werder Bremen, led by goals from Luis Diaz and stand-in captain Dayot Upamecano. The clean-sheet performance keeps Vincent Kompany's team second in the Bundesliga standings, one point behind league leaders Borussia Dortmund entering the winter break.",
+      "why_en": "The result halts an uncharacteristic slump for Bayern and keeps the title race tightly contested at the top of the German top flight.",
+      "sources": [
+        {
+          "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261219-evening/carousel_01.jpg",
+        "published/20261219-evening/carousel_02.jpg",
+        "published/20261219-evening/carousel_03.jpg",
+        "published/20261219-evening/carousel_04.jpg",
+        "published/20261219-evening/carousel_05.jpg",
+        "published/20261219-evening/carousel_06.jpg",
+        "published/20261219-evening/carousel_07.jpg"
+      ],
+      "caption": "Here is the evening briefing for December 19, 2026, covering key developments in global politics, justice, culture, and sport.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss\n\n#WorldNews #GlobalBriefing #USPolitics #JudicialNews #FilmIndustry #Bundesliga",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261219-evening/single_headline.jpg",
+      "caption": "Today's briefing covers US immigration directives, congressional disputes over arms packages, a major federal sentencing, and international culture and sports.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss\n\n#WorldNews #GlobalBriefing #USPolitics #JudicialNews #FilmIndustry #Bundesliga",
+      "alt_text": "English-only news graphic: US Orders Potential Deportation of Thousands of Somali Refugees"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
