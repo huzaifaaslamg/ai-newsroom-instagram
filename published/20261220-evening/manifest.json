@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-20",
+  "slot": "evening",
+  "run_id": "20261220-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-20T14:14:33.220002+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Australia's Home Affairs Department Disables Online Portals Following Cyber-Incident",
+      "summary_en": "Australia's Department of Home Affairs has taken several non-core online forms and portals offline as a precaution while investigating a cyber-incident. The disruption comes as government agencies and major national retailers face an unprecedented wave of cyber-attacks affecting systems and supply chains.",
+      "why_en": "The security incident affects the very agency charged with national cybersecurity, illustrating the vulnerability of critical public and commercial systems to widespread cyber threats.",
+      "sources": [
+        {
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Mexico's Zapatistas Join Rallies Demanding Action for Country's Missing",
+      "summary_en": "Approximately 1,550 members of Mexico's Zapatista National Liberation Army marched in Mexico City alongside collectives of mothers seeking missing relatives. The convergence brought renewed attention to demands for thorough investigations and accountability in a nation where more than 130,000 people are officially listed as disappeared.",
+      "why_en": "The alliance unites a historic Indigenous movement with grassroots search collectives, applying joint pressure on federal authorities to resolve one of Mexico's most pressing human rights crises.",
+      "sources": [
+        {
+          "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+          "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Wales Concludes Its Longest Drought in Two Decades Following Rainfall",
+      "summary_en": "Natural Resources Wales announced that the country's longest drought in 20 years has concluded, after parts of the nation endured 148 days under drought conditions. Recent rainfall has improved hydrological indicators and river flows, transitioning the final catchment areas into recovery.",
+      "why_en": "The prolonged drought followed the country's hottest recorded summer, highlighting escalating environmental stress on ecosystems and the need to adapt to changing rainfall patterns.",
+      "sources": [
+        {
+          "title": "Wales' longest drought in 20 years comes to an end",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Travis Head Offered Landmark Fifteen Million Dollar Pakistan Super League Deal",
+      "summary_en": "Australian cricketer Travis Head has been offered a three-year contract worth 23.2 million Australian dollars ($15 million) by Pakistan Super League franchise Multan Sultans starting in 2028. Head has opted out of franchise cricket next year to balance family life and international duties.",
+      "why_en": "If finalized, the proposal would be the most lucrative contract in franchise cricket history, reflecting growing financial competition between domestic T20 leagues for elite international players.",
+      "sources": [
+        {
+          "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Ten-Man Barcelona Defeats Real Sociedad to Extend La Liga Lead",
+      "summary_en": "Barcelona defeated Real Sociedad 3-0 to extend their lead at the top of La Liga to 11 points, despite defender Gerard Martin receiving a first-half red card. Raphinha scored twice early in the match and Joao Cancelo added a third goal to seal the team's 12th consecutive victory in all competitions.",
+      "why_en": "The result gives Barcelona a commanding double-digit advantage in the Spanish title race as the league enters its festive break.",
+      "sources": [
+        {
+          "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261220-evening/carousel_01.jpg",
+        "published/20261220-evening/carousel_02.jpg",
+        "published/20261220-evening/carousel_03.jpg",
+        "published/20261220-evening/carousel_04.jpg",
+        "published/20261220-evening/carousel_05.jpg",
+        "published/20261220-evening/carousel_06.jpg",
+        "published/20261220-evening/carousel_07.jpg"
+      ],
+      "caption": "A summary of key global stories for December 20, 2026, including cybersecurity measures in Australia, human rights demonstrations in Mexico, environmental milestones in Wales, and major sports updates. What are your perspectives on these events?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss\n\n#WorldNews #CyberSecurity #Mexico #Climate #Wales #Cricket #LaLiga #GlobalBriefing",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261220-evening/single_headline.jpg",
+      "caption": "Today's briefing covers Australian departmental cyber disruptions, Zapatista marches in Mexico City, Wales emerging from historic drought, and international sporting news. Join the discussion below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss\n\n#WorldNews #CyberSecurity #Mexico #Climate #Wales #Cricket #LaLiga #GlobalBriefing",
+      "alt_text": "English-only news graphic: Australia's Home Affairs Department Disables Online Portals Following Cyber-Incident"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
