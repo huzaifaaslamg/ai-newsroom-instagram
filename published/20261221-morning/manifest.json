@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-21",
+  "slot": "morning",
+  "run_id": "20261221-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-21T00:16:46.656237+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Mass Hezbollah Rally in Beirut Protests Lebanese Government Disarmament Push",
+      "summary_en": "Tens of thousands of Hezbollah supporters demonstrated in central Beirut amid an escalating dispute with the Lebanese government over efforts to disarm the militia. The demonstration followed state decisions to ban the group's armed activities, pursue a US-brokered security agreement with Israel, and prosecute suspects linked to a large cache of seized explosives.",
+      "why_en": "The confrontation marks the tensest standoff between Lebanese authorities and Hezbollah in nearly two decades as the government attempts to establish sovereign control over national defence.",
+      "sources": [
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "US Congress Passes Six-Month Extension for Warrantless Surveillance Powers",
+      "summary_en": "The United States Senate passed a bipartisan compromise bill reauthorising Section 702 of the Foreign Intelligence Surveillance Act through mid-June, sending the legislation to President Donald Trump. The temporary renewal was made contingent on intelligence officials completing a mandatory declassification review of a court opinion concerning surveillance compliance.",
+      "why_en": "The short-term compromise prevents critical electronic intelligence programmes from lapsing while deferring contentious congressional negotiations over privacy protections and warrant requirements for searches of Americans' communications.",
+      "sources": [
+        {
+          "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+          "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Ukrainian Missile and Drone Strikes Halt Crimean Bridge Rail Traffic",
+      "summary_en": "A coordinated overnight Ukrainian assault using missiles and drones struck the Crimean Bridge, completely halting train traffic across the Kerch Strait. Ukrainian military officials confirmed direct hits on vulnerable railway sections and arches, while regional Russian-installed authorities temporarily halted operations to inspect the structure.",
+      "why_en": "Severing rail movement across the 19-kilometre bridge impedes Russia's ability to transport troops, weapons, and fuel to occupied southern Ukraine and the Crimean peninsula.",
+      "sources": [
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Israeli Prime Minister Condemns Violence After Clashes at Tel Aviv Protests",
+      "summary_en": "Israeli Prime Minister Gadi Eisenkot pledged that his administration would not bow to violence after right-wing demonstrations backed by opposition leader Benjamin Netanyahu led to clashes and dozens of police injuries in Tel Aviv. The unrest has intensified following the formation of a governing coalition supported by Arab political parties.",
+      "why_en": "The unrest highlights severe internal political and ethnic friction inside Israel, as senior ministers and the opposition trade accusations over the rule of law and public safety.",
+      "sources": [
+        {
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Manchester United Slump to Premier League Bottom After Arsenal Defeat",
+      "summary_en": "Manchester United fell to the bottom of the Premier League standings after suffering a 3-2 defeat against Arsenal at the Emirates Stadium. Despite two goals from captain Bruno Fernandes, the loss left United with only 11 points from 16 fixtures, while Arsenal preserved a six-point cushion at the summit.",
+      "why_en": "The result represents a historic low for the 13-time Premier League champions, deepening relegation fears under manager Mauricio Pochettino heading into the Christmas period.",
+      "sources": [
+        {
+          "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261221-morning/carousel_01.jpg",
+        "published/20261221-morning/carousel_02.jpg",
+        "published/20261221-morning/carousel_03.jpg",
+        "published/20261221-morning/carousel_04.jpg",
+        "published/20261221-morning/carousel_05.jpg",
+        "published/20261221-morning/carousel_06.jpg",
+        "published/20261221-morning/carousel_07.jpg"
+      ],
+      "caption": "Our morning briefing highlights major developments: Lebanon's escalating political standoff, US surveillance legislation, Crimean Bridge strikes, Israeli domestic unrest, and Premier League action.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Lebanon #Crimea #Israel #USPolitics #PremierLeague #MorningBriefing",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261221-morning/single_headline.jpg",
+      "caption": "Explore the leading global news developments for 21 December 2026, spanning international security, legislative decisions, and sports.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Lebanon #Crimea #Israel #USPolitics #PremierLeague #MorningBriefing",
+      "alt_text": "English-only news graphic: Mass Hezbollah Rally in Beirut Protests Lebanese Government Disarmament Push"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
