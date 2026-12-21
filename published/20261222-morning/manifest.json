@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-22",
+  "slot": "morning",
+  "run_id": "20261222-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-22T03:32:48.748160+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US Congress Passes Legislation Tightening Export Controls on AI Chips",
+      "summary_en": "The US House of Representatives and Senate have approved sweeping legislation imposing strict controls on advanced artificial intelligence semiconductors. The measure mandates tracking systems to prevent smuggling to restricted nations and directs the administration to seek allied restrictions on chipmaking equipment sales.",
+      "why_en": "The bipartisan move follows intense scrutiny of Nvidia and concerns over illicit chip transfers to China, prompting immediate objections from Beijing and concern from the European Commission.",
+      "sources": [
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "SpaceX Catches Super Heavy Booster Following Starship Rocket Launch",
+      "summary_en": "SpaceX successfully launched a Super Heavy Starship rocket and caught its returning booster at the launchpad on Monday. The operation represents the company's second successful booster catch as part of its efforts to achieve full rocket reusability.",
+      "why_en": "The milestone occurred after an initial launch attempt was postponed due to launchpad propellant leaks, with the rocket's upper stage scheduled for return approximately 22 hours later.",
+      "sources": [
+        {
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Severe Winter Storm Knocks Out Power and Disrupts Holiday Travel",
+      "summary_en": "Winter storms have cut power to hundreds of thousands of residents across Washington state, Oregon, and California while grounding hundreds of flights. The powerful weather system is moving eastward across North America ahead of the Christmas weekend.",
+      "why_en": "Aviation and transport officials have warned travellers to prepare for severe delays during what is projected to be one of the busiest holiday travel periods in two decades.",
+      "sources": [
+        {
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Winter storm threatens holiday travel in US",
+          "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Microsoft Chief Warns Rapid AI Advances Impose Costly Global Burden",
+      "summary_en": "Microsoft Chief Executive Satya Nadella stated that the rapid deployment of frontier AI models has created an ongoing expense for businesses forced to spend heavily to maintain cybersecurity. He called on leading model developers to focus more resources on defensive capabilities rather than offensive exploit discovery.",
+      "why_en": "The comments reflect growing corporate concern over cybersecurity vulnerabilities and the escalating costs organisations face to protect infrastructure against AI-assisted threats.",
+      "sources": [
+        {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "Ancient Pebble Mosaic Unearthed at Greek School Where Aristotle Taught",
+      "summary_en": "Archaeologists excavating the Royal Gymnasium of Mieza in northern Greece have uncovered a 150-square-metre pebble mosaic dating to the 4th Century BC. The intricate floor artwork depicts a garden arranged according to sacred geometry at the site where Aristotle tutored Alexander the Great.",
+      "why_en": "Greek authorities described the unearthing as a major discovery that sheds fresh light on Classical-era art, architecture, and educational centres in ancient Macedonia.",
+      "sources": [
+        {
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261222-morning/carousel_01.jpg",
+        "published/20261222-morning/carousel_02.jpg",
+        "published/20261222-morning/carousel_03.jpg",
+        "published/20261222-morning/carousel_04.jpg",
+        "published/20261222-morning/carousel_05.jpg",
+        "published/20261222-morning/carousel_06.jpg",
+        "published/20261222-morning/carousel_07.jpg"
+      ],
+      "caption": "A round-up of today's key developments, from US export restrictions on AI chips to major space milestones and severe holiday weather. Which of these issues matters most to you?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #SpaceX #AIEthics #WinterStorm #Archaeology #GlobalAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261222-morning/single_headline.jpg",
+      "caption": "Here are today's notable global stories covering international policy, technology, weather, and archaeology. Share your perspective on today's events.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Technology #SpaceX #AIEthics #WinterStorm #Archaeology #GlobalAffairs",
+      "alt_text": "English-only news graphic: US Congress Passes Legislation Tightening Export Controls on AI Chips"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
