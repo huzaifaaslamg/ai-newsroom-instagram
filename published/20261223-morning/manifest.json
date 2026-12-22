@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-23",
+  "slot": "morning",
+  "run_id": "20261223-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-23T01:49:50.636294+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "US Congress Passes Legislation Tightening Semiconductor Export Controls to China",
+      "summary_en": "The United States Congress has approved legislation designed to strengthen restrictions on the export of advanced semiconductors and chipmaking equipment to China. The measure, which cleared both the Senate and the House of Representatives, now heads to the White House for presidential approval.",
+      "why_en": "The bipartisan move reflects growing security concerns over artificial intelligence hardware and threatens to disrupt international supply chains for major global chipmakers.",
+      "sources": [
+        {
+          "title": "Congress passes legislation to increase restrictions on exports to China",
+          "url": "https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "wset.com",
+          "source_country": "United States"
+        },
+        {
+          "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+          "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "reflector.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "US Consumer Confidence Drops Sharply in December Below Expectations",
+      "summary_en": "The Conference Board's Consumer Confidence Index dropped to 92.2 in December from a revised 102.4 in the previous month, significantly underperforming market projections. Economists attributed the decline to pressures from sustained higher borrowing costs and inflation expectations.",
+      "why_en": "Consumer sentiment is an important gauge of household economic outlook and recession risk as central banks maintain elevated interest rates.",
+      "sources": [
+        {
+          "title": "US December consumer confidence 92 . 2 vs 102 . 0 expected",
+          "url": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "investinglive.com",
+          "source_country": ""
+        },
+        {
+          "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+          "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "reflector.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "US Senate Passes Water Infrastructure Bill Authorizing Regional Projects",
+      "summary_en": "The United States Senate passed the Water Resources Development Act of 2026 by unanimous consent, sending the bipartisan authorization measure to the White House. The legislation includes 63 million dollars in dedicated federal authorizations for regional water and wastewater management projects in California.",
+      "why_en": "The biennial legislation authorizes key federal flood management, ecosystem restoration, and water conservation investments to address deteriorating infrastructure and severe climate impacts.",
+      "sources": [
+        {
+          "title": "Sonoma Water Applauds Congressional Passage of $63 Million in Federal Water Infrastructure Authorizations",
+          "url": "https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "sonomasun.com",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Canadian Press Editors Vote US Tariff Dispute as Top 2026 Story",
+      "summary_en": "News editors and directors across Canada selected the ongoing tariff dispute with the United States as The Canadian Press News Story of the Year for 2026. The selection marks the second consecutive year that cross-border trade friction and supply-chain diversification led the annual news poll.",
+      "why_en": "Protracted tariff disagreements between the two North American trading partners continue to reshape regional trade relationships and diplomatic priorities.",
+      "sources": [
+        {
+          "title": "How news editors across the country picked U . S . tariffs as CP top 2026 story",
+          "url": "https://www.pentictonherald.ca/news/national_news/article_4aafb034-aef9-5df3-a6d9-07b26e4029d1.html",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "pentictonherald.ca",
+          "source_country": "Canada"
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "Daniel Radcliffe Rules Out Returning to Harry Potter on Stage",
+      "summary_en": "Actor Daniel Radcliffe confirmed he will not reprise his signature role in the Broadway production of 'Harry Potter and the Cursed Child', stating he has no desire to play the character again. Radcliffe expressed goodwill toward former co-stars returning to the franchise and offered support to the upcoming television adaptation.",
+      "why_en": "Radcliffe's definitive step away signals a generational transition for one of the entertainment industry's most enduring and lucrative franchises.",
+      "sources": [
+        {
+          "title": "Daniel Radcliffe Says He Is Done Playing Harry Potter : Here Why",
+          "url": "https://kwhn.iheart.com/content/2026-12-22-daniel-radcliffe-reveals-why-he-wont-play-harry-potter-again/",
+          "date": "2026-12-22T18:15:00+00:00",
+          "domain": "kwhn.iheart.com",
+          "source_country": "United States"
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261223-morning/carousel_01.jpg",
+        "published/20261223-morning/carousel_02.jpg",
+        "published/20261223-morning/carousel_03.jpg",
+        "published/20261223-morning/carousel_04.jpg",
+        "published/20261223-morning/carousel_05.jpg",
+        "published/20261223-morning/carousel_06.jpg",
+        "published/20261223-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is your morning briefing covering major developments in semiconductor trade policy, consumer economic indicators, water infrastructure, and international commerce.\n\nSources:\n• wset.com: https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt\n• reflector.com: http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html\n• investinglive.com: https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/\n• sonomasun.com: https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/\n• pentictonherald.ca: https://www.pentictonherald.ca/news/national_news/article_4aafb034-aef9-5df3-a6d9-07b26e4029d1.html\n\n#WorldNews #Technology #Economy #Trade #Infrastructure #Culture #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261223-morning/single_headline.jpg",
+      "caption": "Today's briefing covers new US technology export controls, shifting economic confidence, regional infrastructure legislation, and top international news.\n\nSources:\n• wset.com: https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt\n• reflector.com: http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html\n• investinglive.com: https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/\n• sonomasun.com: https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/\n• pentictonherald.ca: https://www.pentictonherald.ca/news/national_news/article_4aafb034-aef9-5df3-a6d9-07b26e4029d1.html\n\n#WorldNews #Technology #Economy #Trade #Infrastructure #Culture #NewsBrief",
+      "alt_text": "English-only news graphic: US Congress Passes Legislation Tightening Semiconductor Export Controls to China"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
