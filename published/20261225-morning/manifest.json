@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-25",
+  "slot": "morning",
+  "run_id": "20261225-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-25T01:35:47.181098+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "ECONOMY",
+      "headline_en": "US and China Agree to Extend Trade Truce by Six Months",
+      "summary_en": "The United States and China have agreed to extend their bilateral trade truce by six months, keeping an agreement established in October 2025 active until at least July 10. The arrangement temporarily pauses tariff hikes while preserving Chinese commitments to buy American agricultural products and suspend rare earth export restrictions.",
+      "why_en": "The agreement stabilizes commercial relations between the two largest economies as Washington considers tighter export curbs on advanced semiconductors and both sides attempt to manage trade tensions.",
+      "sources": [
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy",
+      "summary_en": "The Amsterdam District Court has ordered Meta to immediately cease sales of its camera-equipped smart glasses in the Netherlands, ruling that the product lacks sufficient safeguards to protect the privacy of others. The court also barred Meta from using video footage of Dutch residents to train artificial intelligence models.",
+      "why_en": "The ruling marks one of the strictest legal restrictions against wearable camera technology to date, with Meta facing potential non-compliance fines of up to 10 million euros while it prepares an appeal.",
+      "sources": [
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronauts Spacewalk Outside Space Station to Replace Faulty Cooling Pump",
+      "summary_en": "Astronauts Anil Menon from NASA and Joshua Kutryk from the Canadian Space Agency conducted a five-hour spacewalk outside the International Space Station. The operation began the replacement of an external ammonia cooling pump that abruptly shut down on December 21.",
+      "why_en": "Although the space station's secondary cooling system remains fully functional and the crew faces no immediate danger, replacing the pump is necessary to restore critical system redundancy.",
+      "sources": [
+        {
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Imperial Brands Considers Accepting Thirty Billion Pound Takeover Bid",
+      "summary_en": "The board of UK-based tobacco manufacturer Imperial Brands announced it is minded to recommend a 30-billion-pound takeover offer from a consortium of Altria and Japan Tobacco. The potential deal reflects wider industry consolidation as companies adapt to declining smoking rates by expanding into alternatives such as vapes.",
+      "why_en": "If finalized, the sale would remove another major dividend-paying business from the London stock market following multiple recent buyouts by overseas firms.",
+      "sources": [
+        {
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "Belgian King Urges Swift Resolution to Nation's Political Budget Crisis",
+      "summary_en": "In his annual Christmas Eve speech, King Philippe of Belgium called for a quick conclusion to the nation's political impasse following the resignation of Prime Minister Bart De Wever. The coalition government broke down after parties failed to agree on a 10-billion-euro austerity budget.",
+      "why_en": "The monarch, who rarely comments publicly on current political developments, warned that the country cannot afford an extended leadership vacuum amid broader international and domestic uncertainties.",
+      "sources": [
+        {
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261225-morning/carousel_01.jpg",
+        "published/20261225-morning/carousel_02.jpg",
+        "published/20261225-morning/carousel_03.jpg",
+        "published/20261225-morning/carousel_04.jpg",
+        "published/20261225-morning/carousel_05.jpg",
+        "published/20261225-morning/carousel_06.jpg",
+        "published/20261225-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's morning briefing covers the US-China trade truce extension, a Dutch court ruling on smart glasses, an ISS repair spacewalk, a major UK tobacco takeover offer, and Belgium's royal message on political gridlock. What are your perspectives on these developments?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Trade #Technology #SpaceScience #Business #Europe #DailyNews",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261225-morning/single_headline.jpg",
+      "caption": "Key international developments this morning spanning global trade, technology regulation, space exploration, business acquisitions, and European politics. Share your thoughts on today's top stories.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Trade #Technology #SpaceScience #Business #Europe #DailyNews",
+      "alt_text": "English-only news graphic: US and China Agree to Extend Trade Truce by Six Months"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
