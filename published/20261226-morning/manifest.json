@@ -1,0 +1,135 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-26",
+  "slot": "morning",
+  "run_id": "20261226-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-26T01:30:36.200964+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "BUSINESS",
+      "headline_en": "China Warns US Chip Export Legislation Will Cause Global Economic Disruption",
+      "summary_en": "China's Commerce Ministry warned that new US legislation tightening semiconductor export controls will cause massive disruption and chaos in international supply chains. US President Donald Trump stated he plans to sign the bill after its passage by Congress, while Beijing vowed to take countermeasures to protect its interests.",
+      "why_en": "The escalating friction over artificial intelligence hardware threatens to undermine recent trade truces between the world's two largest economies and disrupt worldwide semiconductor manufacturing.",
+      "sources": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Trump Warns Iran Over Standoff as Tehran Insists on Ceasefire Terms",
+      "summary_en": "US President Donald Trump warned Iran on Christmas Eve that it must cooperate or face severe consequences, asserting Washington has the upper hand. In response, Iranian Foreign Minister Abbas Araghchi stated that the ongoing war was imposed on Iran and reiterated that fighting would only cease if Washington accepts Tehran's previously stated conditions.",
+      "why_en": "The exchange highlights ongoing geopolitical tensions and the precarious state of regional stability as military stalemate and stalled diplomatic mediation continue into the new year.",
+      "sources": [
+        {
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Russia and Ukraine Christmas Ceasefire Holds as Moscow Resists Truce Extension",
+      "summary_en": "A 48-hour US-brokered Christmas ceasefire between Russia and Ukraine held on Friday, although both nations traded accusations of minor violations. Ukrainian and European officials called for an extended continuous truce through early January, but the Kremlin indicated it would only adhere to the existing scheduled holiday pauses.",
+      "why_en": "The temporary pause provided brief respite on the front line, but Russia's reluctance to extend it underscores the formidable obstacles facing broader peace efforts.",
+      "sources": [
+        {
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Severe Winter Storms Disrupt Travel and Cut Power Across the US",
+      "summary_en": "Intense winter weather brought snow, rain, and fierce winds across parts of the United States on Christmas Day, leaving over 200,000 customers without electricity, primarily along the East Coast. The storms also resulted in hundreds of flight cancellations and thousands of delays during peak holiday travel.",
+      "why_en": "The harsh conditions disrupted holiday transportation and public utility networks during one of the busiest travel periods of the year.",
+      "sources": [
+        {
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "King Charles Warns Technology Must Never Eclipse the Light of Humanity",
+      "summary_en": "In his annual Christmas broadcast delivered from Highgrove, King Charles III reflected on the rapid advance of artificial intelligence, warning that technological power must never eclipse human compassion and connection. He highlighted selfless service in communities as the defining essence of what it means to be human.",
+      "why_en": "The address reflects growing global debates regarding the ethical limits and societal impact of artificial intelligence on human life and values.",
+      "sources": [
+        {
+          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Watch: The King's Christmas message in full",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261226-morning/carousel_01.jpg",
+        "published/20261226-morning/carousel_02.jpg",
+        "published/20261226-morning/carousel_03.jpg",
+        "published/20261226-morning/carousel_04.jpg",
+        "published/20261226-morning/carousel_05.jpg",
+        "published/20261226-morning/carousel_06.jpg",
+        "published/20261226-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers China's warning over US semiconductor laws, high-level tensions between Washington and Tehran, the status of the holiday ceasefire in Ukraine, US winter storm disruptions, and King Charles's message on technology and humanity. How do you view the global balance between technological growth and international stability? Share your perspectives.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #TradeTensions #Diplomacy #WeatherAlert #TechNews #InternationalRelations",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261226-morning/single_headline.jpg",
+      "caption": "From new warnings over technology trade and regional standoffs to holiday pauses and winter travel disruptions, here is your global morning briefing for 26 December 2026. What development do you think will carry the biggest impact heading into 2027?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #TradeTensions #Diplomacy #WeatherAlert #TechNews #InternationalRelations",
+      "alt_text": "English-only news graphic: China Warns US Chip Export Legislation Will Cause Global Economic Disruption"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
