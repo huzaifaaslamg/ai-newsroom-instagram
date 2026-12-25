@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-25",
+  "slot": "evening",
+  "run_id": "20261225-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-25T15:17:44.683330+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "ECONOMY",
+      "headline_en": "United States and China Agree to Extend Trade Truce for Six Months",
+      "summary_en": "Washington and Beijing have agreed to extend their bilateral trade truce by six months, maintaining a pause on threatened tariffs while US officials seek to expand domestic critical mineral supplies. The extension comes as US lawmakers advance legislation to tighten export restrictions on advanced artificial intelligence semiconductors.",
+      "why_en": "The agreement offers temporary market stability for the world's two largest economies as both governments navigate contentious disputes over advanced technology trade and export controls.",
+      "sources": [
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Dutch Court Halts Meta Smart Glasses Sales Over Data Privacy Concerns",
+      "summary_en": "An Amsterdam district court ordered Meta to immediately cease selling its camera-equipped smart glasses in the Netherlands, finding insufficient safeguards to protect bystander privacy. The ruling also bars the company from using video captured of Dutch residents to train artificial intelligence models.",
+      "why_en": "The judgment represents one of the strictest European legal interventions against AI wearable hardware to date and establishes significant compliance risks for consumer smart technology.",
+      "sources": [
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Severe Winter Storms Disrupt Holiday Travel and Power Across United States",
+      "summary_en": "A dual-sided winter storm system brought snow, blizzard conditions, high winds, and heavy rain across broad sections of the United States. The weather triggered ground stops at major East Coast airports, forced more than 1,200 flight cancellations, and cut electricity to roughly 185,000 utility customers.",
+      "why_en": "The widespread disruptions severely impacted peak year-end holiday transit, leading transport operators and regional emergency agencies to issue emergency and flood alerts.",
+      "sources": [
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronauts Postpone ISS Coolant Pump Repair After Spacewalk Connector Snag",
+      "summary_en": "Two astronauts outside the International Space Station suspended a planned replacement of a failing coolant pump after struggling to release a stubborn connector on an ammonia line. Mission controllers postponed the urgent repair work to an upcoming scheduled spacewalk.",
+      "why_en": "External coolant loops are vital for regulating temperatures aboard the station, requiring precise hardware adjustments during complex spacewalk operations.",
+      "sources": [
+        {
+          "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Syrian Villagers Work to Preserve Ancient Western Neo-Aramaic Language",
+      "summary_en": "In the Syrian mountain village of Maaloula, community volunteers are organising language classes and songs for children to preserve Western Neo-Aramaic. With fewer than 10,000 speakers surviving globally after years of displacement and conflict, the ancient tongue faces classification as an endangered language.",
+      "why_en": "Western Neo-Aramaic is the sole remaining spoken branch of the language spoken across the Levant during antiquity, making grassroots educational initiatives central to its survival.",
+      "sources": [
+        {
+          "title": "The language of Jesus, on the lips of Syria’s children",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261225-evening/carousel_01.jpg",
+        "published/20261225-evening/carousel_02.jpg",
+        "published/20261225-evening/carousel_03.jpg",
+        "published/20261225-evening/carousel_04.jpg",
+        "published/20261225-evening/carousel_05.jpg",
+        "published/20261225-evening/carousel_06.jpg",
+        "published/20261225-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's global evening briefing examines the US-China trade extension, a Dutch court ruling on smart glasses, severe US winter storms, an ISS spacewalk delay, and linguistic heritage efforts in Syria. Which development do you find most impactful?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #TradeNews #TechPolicy #SpaceScience #ExtremeWeather #CulturalHeritage",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261225-evening/single_headline.jpg",
+      "caption": "Our global briefing highlights the US-China trade truce renewal, tech privacy rulings in Europe, winter storm travel impacts, and scientific updates from the ISS. Share your thoughts on today's developments.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #TradeNews #TechPolicy #SpaceScience #ExtremeWeather #CulturalHeritage",
+      "alt_text": "English-only news graphic: United States and China Agree to Extend Trade Truce for Six Months"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
