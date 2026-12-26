@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-26",
+  "slot": "evening",
+  "run_id": "20261226-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-26T14:45:38.058738+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Dozens of Chadian Soldiers Killed in Clash With Boko Haram",
+      "summary_en": "Chad's military announced that at least 56 soldiers were killed and 145 injured during a five-hour clash with Boko Haram near the Niger border. The army reported that over 200 militants, including four senior leaders, were killed during the battle.",
+      "why_en": "The assault marks one of the deadliest recent cross-border raids in the Lake Chad basin, drawing international condemnation and calls from the African Union for reinforced regional security measures.",
+      "sources": [
+        {
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "China Warns of Supply Disruption Over US Chip Export Controls",
+      "summary_en": "China's Commerce Ministry warned that newly passed United States export controls on advanced semiconductors and chipmaking gear will trigger major supply chain disruption. Beijing vowed countermeasures after US President Donald Trump stated he plans to sign the legislation.",
+      "why_en": "The escalating technological dispute between the world's two largest economies threatens global semiconductor supply networks and strains recent bilateral trade arrangements.",
+      "sources": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Winter Storms Knock Out Power and Disrupt US Holiday Travel",
+      "summary_en": "Severe winter weather brought snow, rain, and damaging winds across the United States and parts of Canada, cutting electricity to more than 150,000 customers. Thousands of domestic and international flights were delayed or cancelled during peak holiday travel.",
+      "why_en": "The storm system placed heavy pressure on regional power networks and transportation hubs during what was projected to be one of the busiest holiday travel periods in decades.",
+      "sources": [
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "UK Bans Unlicensed Gambling Operators From Sports Sponsorships",
+      "summary_en": "The British government will prohibit gambling firms lacking a domestic licence from sponsoring sports teams and stadium branding starting in August 2027. The measure targets offshore operators that promote services through Premier League clubs without British regulatory oversight.",
+      "why_en": "Regulators aim to close marketing loopholes to safeguard vulnerable consumers and ensure that commercial sponsors in elite sports comply with national consumer protection rules.",
+      "sources": [
+        {
+          "title": "Unlicensed betting sponsors to be banned from Premier League",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "German Voice Actors Resist Netflix AI Dubbing Contracts",
+      "summary_en": "German dubbing actors remain divided over artificial intelligence provisions introduced by Netflix, despite a newly negotiated union contract requiring consent and royalty adjustments for synthetic voices. Dissenting actors argue the protections do not stop AI from training on their voice recordings.",
+      "why_en": "The dispute reflects growing tension between entertainment platforms deploying automated production tools and creative professionals seeking to protect their livelihood and legal rights to their likeness.",
+      "sources": [
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261226-evening/carousel_01.jpg",
+        "published/20261226-evening/carousel_02.jpg",
+        "published/20261226-evening/carousel_03.jpg",
+        "published/20261226-evening/carousel_04.jpg",
+        "published/20261226-evening/carousel_05.jpg",
+        "published/20261226-evening/carousel_06.jpg",
+        "published/20261226-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers deadly clashes in the Lake Chad region, trade frictions over semiconductor technology, severe holiday weather disruptions, and regulatory shifts in sports and media. Share your perspective on these developments.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalEconomy #TechNews #Semiconductors #Africa #SportsBusiness #WeatherUpdate #DailyBriefing",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261226-evening/single_headline.jpg",
+      "caption": "This evening's roundup highlights security operations in Chad, US-China semiconductor tensions, winter weather travel delays, and emerging regulations in sports and artificial intelligence. What are your views on today's headlines?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalEconomy #TechNews #Semiconductors #Africa #SportsBusiness #WeatherUpdate #DailyBriefing",
+      "alt_text": "English-only news graphic: Dozens of Chadian Soldiers Killed in Clash With Boko Haram"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
