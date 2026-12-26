@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-27",
+  "slot": "morning",
+  "run_id": "20261227-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-27T00:23:43.820576+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Russian Strikes Hit Kyiv Power Plant After Christmas Truce Expires",
+      "summary_en": "Following the expiration of a 48-hour Christmas ceasefire, Russian missile strikes hit energy infrastructure in Kyiv, cutting water supplies to parts of the capital and causing casualties. Ukrainian President Volodymyr Zelensky warned that Russia is stockpiling missiles for further attacks before the New Year.",
+      "why_en": "The resumption of strikes disrupts diplomatic efforts and heightens pressure on Ukraine's energy grid during winter ahead of planned holiday pauses.",
+      "sources": [
+        {
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECH",
+      "headline_en": "US Advances Tighter Export Controls on AI Chips to China",
+      "summary_en": "US President Donald Trump announced plans to sign legislation to tighten restrictions on advanced artificial intelligence chip exports to China after unanimous approval from Congress. Beijing pledged to retaliate, warning the measure could trigger chaos in global supply chains.",
+      "why_en": "The move escalates the strategic technological rivalry between Washington and Beijing, impacting the global semiconductor industry and bilateral trade relations.",
+      "sources": [
+        {
+          "title": "Can the US block China’s access to AI chips?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "Winter Storm Triggers US Travel Delays and Holiday Power Outages",
+      "summary_en": "A severe winter storm brought gusty winds, snow, and rain across the United States, leaving hundreds of thousands without electricity and disrupting holiday travel. More than 1,800 flights faced delays over the weekend as cold air settled over eastern regions.",
+      "why_en": "The adverse weather struck during one of the busiest holiday travel periods in decades, straining electrical utilities and transportation networks.",
+      "sources": [
+        {
+          "title": "US storm continues to disrupt holiday travel",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Boxing Day Retail Footfall Drops 11% Amid Shifting Consumer Habits",
+      "summary_en": "Footfall across UK retail destinations fell 11% on Boxing Day compared with the previous year, with high streets experiencing the sharpest decline. Industry analysts attributed the drop to worsening weather, extended online discounting, and tighter household budgets.",
+      "why_en": "The decrease reflects ongoing economic caution among shoppers and a continued transition away from traditional in-person post-holiday sales.",
+      "sources": [
+        {
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+          "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "German Dubbing Actors Clash Over Netflix Artificial Intelligence Contracts",
+      "summary_en": "A dispute has split Germany's dubbing community after Netflix introduced contracts allowing artificial intelligence voice generation. While a performers' union negotiated terms requiring consent and higher royalties, several prominent voice artists continue to oppose the terms over cultural and privacy concerns.",
+      "why_en": "The standoff illustrates growing labour friction in creative sectors as global entertainment platforms integrate generative AI into localization and production.",
+      "sources": [
+        {
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261227-morning/carousel_01.jpg",
+        "published/20261227-morning/carousel_02.jpg",
+        "published/20261227-morning/carousel_03.jpg",
+        "published/20261227-morning/carousel_04.jpg",
+        "published/20261227-morning/carousel_05.jpg",
+        "published/20261227-morning/carousel_06.jpg",
+        "published/20261227-morning/carousel_07.jpg"
+      ],
+      "caption": "Our morning briefing covers the resumption of strikes in Ukraine, tightening US-China tech controls, severe holiday travel disruptions, shifting retail patterns, and AI debates in entertainment. What are your perspectives on these developments?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TechPolicy #Ukraine #GlobalEconomy #WinterStorm #AI #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261227-morning/single_headline.jpg",
+      "caption": "From diplomatic tensions and technology policy to severe weather and evolving labour standards, here are today's top global stories. Which development do you find most significant?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TechPolicy #Ukraine #GlobalEconomy #WinterStorm #AI #NewsBrief",
+      "alt_text": "English-only news graphic: Russian Strikes Hit Kyiv Power Plant After Christmas Truce Expires"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
