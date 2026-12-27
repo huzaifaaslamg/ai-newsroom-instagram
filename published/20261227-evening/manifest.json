@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-27",
+  "slot": "evening",
+  "run_id": "20261227-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-27T15:05:43.107911+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Israeli Air Strike Kills Top Hezbollah Commander Bilal Abu Issa Near Beirut",
+      "summary_en": "The Israeli military killed Hezbollah's chief of staff, Bilal Abu Issa, in an air strike south of Beirut in the Mount Lebanon area. Hezbollah confirmed the commander's death, while Israeli authorities stated the strike aimed to remove an immediate threat, alleging Abu Issa was directing military operations and rebuilding efforts.",
+      "why_en": "The strike marks a major escalation and the most significant Israeli attack against Hezbollah leadership since Prime Minister Gadi Eisenkot took office.",
+      "sources": [
+        {
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "NBA Approves 13-Billion-Dollar Las Vegas Expansion Franchise for 2029 Season",
+      "summary_en": "The NBA Board of Governors has unanimously approved a $13bn bid for a new expansion franchise in Las Vegas, scheduled to begin play in the 2029–30 season. Led by Nancy Walton Laurie and Bill Laurie, the project includes a $10.5bn expansion fee and approximately $2.5bn for a new arena.",
+      "why_en": "The award establishes the NBA's 31st franchise and gives Las Vegas representation across all four major North American professional sports leagues.",
+      "sources": [
+        {
+          "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "England Faces Further Water Restrictions as Second-Year Drought Lowers Reservoirs",
+      "summary_en": "The Environment Agency warned that England faces renewed water restrictions this summer unless rainfall reaches 130% of average levels over winter and spring. Most of England is in drought for a second consecutive year, leaving reservoir levels 15% below normal and prompting preparations for business use cuts.",
+      "why_en": "Persistent dry conditions threaten municipal water supplies, agriculture, and business operations across southern and central England.",
+      "sources": [
+        {
+          "title": "England faces more water restrictions this summer unless heavy rain falls",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "UK Boxing Day Retail Footfall Falls Eleven Percent Year on Year",
+      "summary_en": "Retail footfall across the UK on Boxing Day dropped 11% compared to 2025, according to data from MRI Software, with high streets experiencing the steepest decrease at 15.5%. Analysts cited economic uncertainty, major store closures, bad weather, and a continued migration to online shopping.",
+      "why_en": "The downturn underscores ongoing challenges for traditional brick-and-mortar retailers as consumer spending patterns continue to evolve.",
+      "sources": [
+        {
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Reintroduced Beavers Build Dams and Restore Wetlands in Lincolnshire Project",
+      "summary_en": "A family of beavers reintroduced to Lincolnshire's West Glen River 10 months ago has welcomed a kit and constructed two dams that are altering the river's flow. Conservationists report the structures are creating pools and spreading water, helping the landscape withstand seasonal droughts and manage floods.",
+      "why_en": "The project demonstrates how reintroducing keystone species can support natural flood management and restore drought-affected ecosystems.",
+      "sources": [
+        {
+          "title": "Beavers and their baby create new wetland habitat",
+          "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261227-evening/carousel_01.jpg",
+        "published/20261227-evening/carousel_02.jpg",
+        "published/20261227-evening/carousel_03.jpg",
+        "published/20261227-evening/carousel_04.jpg",
+        "published/20261227-evening/carousel_05.jpg",
+        "published/20261227-evening/carousel_06.jpg",
+        "published/20261227-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's global briefing covers an Israeli strike in Lebanon, NBA expansion in Las Vegas, UK drought warnings, Boxing Day retail shifts, and wildlife restoration in England. What story matters most to you?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #MiddleEast #NBA #Climate #Drought #RetailNews #Environment #NewsBrief",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261227-evening/single_headline.jpg",
+      "caption": "Our evening briefing highlights major developments in world affairs, sports business, climate resilience, retail trends, and ecological recovery. Share your perspectives below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #MiddleEast #NBA #Climate #Drought #RetailNews #Environment #NewsBrief",
+      "alt_text": "English-only news graphic: Israeli Air Strike Kills Top Hezbollah Commander Bilal Abu Issa Near Beirut"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
