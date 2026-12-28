@@ -1,0 +1,107 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-28",
+  "slot": "evening",
+  "run_id": "20261228-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-28T16:13:20.030172+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "CLIMATE",
+      "headline_en": "Record Himalayan Snowfall and Rain Leave at Least 12 Dead",
+      "summary_en": "Severe snowfall and rain across the western Himalayas caused at least 12 deaths over a 48-hour period, with avalanches and landslides disrupting transportation and damaging buildings across Indian-administered and Pakistan-administered areas. In parts of Indian-administered Kashmir, snowfall exceeded nine feet, surpassing totals recorded in any winter over the past decade.",
+      "why_en": "Meteorologists attribute the extreme conditions to consecutive slow-moving westerly disturbances intensified by an unusually strong El Niño, bringing heavy precipitation to high-altitude communities and triggering hazardous slides.",
+      "sources": [
+        {
+          "title": "At least 12 deaths amid record Himalayan snow",
+          "url": "https://srilankamirror.com/2026/12/28/news/at-least-12-deaths-amid-record-himalayan-snow",
+          "date": "2026-12-28T10:45:00+00:00",
+          "domain": "srilankamirror.com",
+          "source_country": "Sri Lanka"
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "AP Data Shows Surge of Women and Children Entering United States",
+      "summary_en": "An Associated Press analysis of federal border data indicates that women and children comprised nearly six of every ten migrants released into the United States between October 2018 and July 2025. Among arrivals from Mexico, Guatemala, El Salvador, and Honduras, women and children made up at least 75 percent, marking a substantial demographic shift from earlier years.",
+      "why_en": "The demographic transition has altered the integration needs of receiving cities, shifting community demands toward local school capacity, family-oriented services, and broader changes in the low-wage labor pool.",
+      "sources": [
+        {
+          "title": "After the border : In recent immigration surge , AP data shows a dramatic shift of more women and kids",
+          "url": "https://www.salemnews.net/news/local-news/2026/12/after-the-border-in-recent-immigration-surge-ap-data-shows-a-dramatic-shift-of-more-women-and-kids/",
+          "date": "2026-12-28T10:45:00+00:00",
+          "domain": "salemnews.net",
+          "source_country": "United States"
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "India GDP Growth Projected at 7.5 Percent for FY27",
+      "summary_en": "A survey conducted by the Federation of Indian Chambers of Commerce and Industry projected India's annual real GDP growth at 7.5 percent for the 2026–27 financial year, easing to 7 percent in the final quarter. Headline consumer price inflation is forecast to average 5.3 percent, with persistent food prices maintaining near-term pressure.",
+      "why_en": "The survey outlines key economic expectations for one of the world's largest emerging markets, identifying industrial expansion alongside climate-related risks to agriculture and workforce shifts linked to artificial intelligence.",
+      "sources": [
+        {
+          "title": "India GDP growth to slow to 7 % in Q4 FY27 , inflation seen at 5 . 9 %: FICCI Survey",
+          "url": "https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece",
+          "date": "2026-12-28T10:45:00+00:00",
+          "domain": "thehindubusinessline.com",
+          "source_country": "India"
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "German Companies Expand Investments and Innovation Partnerships Across China",
+      "summary_en": "Bilateral trade between China and Germany rose 6.2 percent to 1.2 trillion yuan during the first nine months of 2026, accompanied by rising German foreign direct investment. Corporations including BASF, BMW, and Volkswagen are increasingly localizing research and development in China to accelerate product launches in electric vehicles and advanced automation.",
+      "why_en": "The data reflects a structural shift in economic relations, moving from traditional export markets toward integrated industrial innovation and joint technology development.",
+      "sources": [
+        {
+          "title": "Yearender : When German craftsmanship meets Chinese innovation -- a new chapter in win - win cooperation",
+          "url": "http://www.azerbaijannews.net/news/279529089/yearender-when-german-craftsmanship-meets-chinese-innovation-a-new-chapter-in-win-win-cooperation",
+          "date": "2026-12-28T10:45:00+00:00",
+          "domain": "azerbaijannews.net",
+          "source_country": "Azerbaijan"
+        }
+      ]
+    },
+    {
+      "category": "HEALTH",
+      "headline_en": "Medical Cannabis Improves Quality of Life for PTSD Patients, Study Finds",
+      "summary_en": "A longitudinal study published in Psychopharmacology tracking 446 patients from the UK Medical Cannabis Registry found sustained improvements in health-related quality of life over a two-year period. Participants treated with cannabis-based medicinal products reported substantial reductions in PTSD symptoms, anxiety, and sleep disturbances, with fatigue and insomnia reported as the main adverse effects.",
+      "why_en": "The findings provide extended clinical evidence regarding outcomes for post-traumatic stress disorder patients who do not respond to conventional pharmaceutical therapies.",
+      "sources": [
+        {
+          "title": "Cannabis Improves Quality of Life for People with PTSD",
+          "url": "https://azmarijuana.com/arizona-medical-marijuana-news/cannabis-improves-quality-of-life-for-people-with-post-traumatic-stress-disorder-ptsd/",
+          "date": "2026-12-28T10:45:00+00:00",
+          "domain": "azmarijuana.com",
+          "source_country": "United States"
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261228-evening/carousel_01.jpg",
+        "published/20261228-evening/carousel_02.jpg",
+        "published/20261228-evening/carousel_03.jpg",
+        "published/20261228-evening/carousel_04.jpg",
+        "published/20261228-evening/carousel_05.jpg",
+        "published/20261228-evening/carousel_06.jpg",
+        "published/20261228-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers severe Himalayan weather impacts, shifting migration patterns, global economic forecasts, international industrial partnerships, and health research findings. How are these developments affecting your region?\n\nSources:\n• srilankamirror.com: https://srilankamirror.com/2026/12/28/news/at-least-12-deaths-amid-record-himalayan-snow\n• salemnews.net: https://www.salemnews.net/news/local-news/2026/12/after-the-border-in-recent-immigration-surge-ap-data-shows-a-dramatic-shift-of-more-women-and-kids/\n• thehindubusinessline.com: https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece\n• azerbaijannews.net: http://www.azerbaijannews.net/news/279529089/yearender-when-german-craftsmanship-meets-chinese-innovation-a-new-chapter-in-win-win-cooperation\n• azmarijuana.com: https://azmarijuana.com/arizona-medical-marijuana-news/cannabis-improves-quality-of-life-for-people-with-post-traumatic-stress-disorder-ptsd/\n\n#WorldNews #GlobalEconomy #ClimateImpact #HealthResearch #BusinessNews #ImmigrationData #ScienceUpdate",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261228-evening/single_headline.jpg",
+      "caption": "Here is an overview of major developments around the world today, spanning extreme weather, global trade, economic forecasts, and medical research. Share your thoughts on today's top stories.\n\nSources:\n• srilankamirror.com: https://srilankamirror.com/2026/12/28/news/at-least-12-deaths-amid-record-himalayan-snow\n• salemnews.net: https://www.salemnews.net/news/local-news/2026/12/after-the-border-in-recent-immigration-surge-ap-data-shows-a-dramatic-shift-of-more-women-and-kids/\n• thehindubusinessline.com: https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece\n• azerbaijannews.net: http://www.azerbaijannews.net/news/279529089/yearender-when-german-craftsmanship-meets-chinese-innovation-a-new-chapter-in-win-win-cooperation\n• azmarijuana.com: https://azmarijuana.com/arizona-medical-marijuana-news/cannabis-improves-quality-of-life-for-people-with-post-traumatic-stress-disorder-ptsd/\n\n#WorldNews #GlobalEconomy #ClimateImpact #HealthResearch #BusinessNews #ImmigrationData #ScienceUpdate",
+      "alt_text": "English-only news graphic: Record Himalayan Snowfall and Rain Leave at Least 12 Dead"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
