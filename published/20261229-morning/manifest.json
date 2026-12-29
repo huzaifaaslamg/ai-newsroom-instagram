@@ -1,0 +1,142 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-29",
+  "slot": "morning",
+  "run_id": "20261229-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-29T05:09:46.769897+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US Strikes Havana Site as Cuba Denounces Attack and Cuts Ties",
+      "summary_en": "United States military aircraft carried out predawn airstrikes on a military facility and naval shipyard in Havana's port, with President Donald Trump asserting the operation destroyed covert Cuban attack drones threatening the US. Cuban President Miguel Diaz-Canel condemned the strikes as completely unjustified, denied having offensive weapons aimed at US territory, and announced that Cuba is cutting diplomatic relations with Washington.",
+      "why_en": "The attack represents the first direct US military strike on Cuba since the 1961 Bay of Pigs invasion, marking a major escalation in regional tensions and drawing swift international concern.",
+      "sources": [
+        {
+          "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Why did Trump strike Cuba now?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "What we know so far about US attack on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+          "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECH",
+      "headline_en": "Trump Declines to Sign Congressional Bill Limiting AI Chip Exports",
+      "summary_en": "President Donald Trump announced he will not sign the Export Controls Modernization Act passed by Congress, opting instead to allow the legislation to take effect without his signature. Trump argued that the measure, which restricts exports of advanced semiconductor manufacturing equipment to China and other adversaries, is unnecessary and risks damaging bilateral relations and trade with Beijing.",
+      "why_en": "The decision exposes policy friction over US technological export controls and introduces regulatory uncertainty for global semiconductor supply chains and international chipmakers.",
+      "sources": [
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECH",
+      "headline_en": "Indian Courts Deploy Artificial Intelligence Tools to Tackle Massive Case Backlog",
+      "summary_en": "Courts across India are piloting artificial intelligence platforms such as Adalat AI to automate clerical paperwork, generate speech-to-text transcriptions, and digitize records. The technology has been introduced in approximately a quarter of the country's courtrooms to help address administrative gridlock in a judicial system carrying more than fifty million pending cases.",
+      "why_en": "Integrating artificial intelligence into judicial administration could substantially speed up court proceedings and reduce lengthy pretrial detentions across India's heavily overburdened legal system.",
+      "sources": [
+        {
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Quadrantid Meteor Shower Expected to Peak in Early January",
+      "summary_en": "The annual Quadrantid meteor shower is forecast to reach its peak activity between January 3 and 4, offering observers viewing rates of up to 120 meteors per hour under clear skies. Originating from dust left behind by the asteroid 2003 EH1, the shower is widely recognized for producing bright, long-lasting fireball meteors.",
+      "why_en": "The Quadrantids provide one of the most intense celestial events of the year, visible to the naked eye for observers who have dark skies away from urban light pollution.",
+      "sources": [
+        {
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Retail Rules and Legal Protections Govern Post-Holiday Gift Returns",
+      "summary_en": "Consumers navigating post-Christmas returns encounter distinct legal protections depending on whether gifts were purchased in physical shops or online. Under consumer regulations, faulty items qualify for a full refund within thirty days, whereas exchanges or refunds for non-faulty store-bought goods remain subject to individual retailer policies.",
+      "why_en": "Return volumes peak immediately after the holiday season, making statutory rights and individual store policies vital information for shoppers managing unwanted or ill-fitting merchandise.",
+      "sources": [
+        {
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261229-morning/carousel_01.jpg",
+        "published/20261229-morning/carousel_02.jpg",
+        "published/20261229-morning/carousel_03.jpg",
+        "published/20261229-morning/carousel_04.jpg",
+        "published/20261229-morning/carousel_05.jpg",
+        "published/20261229-morning/carousel_06.jpg",
+        "published/20261229-morning/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers US airstrikes on military targets in Havana, debates over US semiconductor export legislation, AI deployment in Indian courts, the Quadrantid meteor shower, and post-holiday consumer return policies. Which story are you following closest?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss\n\n#GlobalNews #WorldAffairs #USPolitics #Technology #Semiconductors #Science #Astronomy",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261229-morning/single_headline.jpg",
+      "caption": "From US military action in Havana and technology export politics to judicial administrative reforms in India, here are key global news developments for December 29, 2026. Share your perspectives on these events.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss\n\n#GlobalNews #WorldAffairs #USPolitics #Technology #Semiconductors #Science #Astronomy",
+      "alt_text": "English-only news graphic: US Strikes Havana Site as Cuba Denounces Attack and Cuts Ties"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
