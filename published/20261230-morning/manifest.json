@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-30",
+  "slot": "morning",
+  "run_id": "20261230-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-30T02:48:47.751840+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US Defends Cuba Shipyard Strikes at UN Amid Broad International Condemnation",
+      "summary_en": "The United States defended its strikes on a Havana shipyard during an emergency UN Security Council session, claiming the action countered a covert drone capability. Cuba denied developing offensive weapons and severed diplomatic ties, while UN Secretary-General António Guterres, China, Russia, and European leaders criticised the strikes as a breach of international law.",
+      "why_en": "The confrontation marks a severe escalation in Washington-Havana relations, triggering widespread diplomatic blowback and narrowing avenues for dialogue.",
+      "sources": [
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Why has Trump attacked Cuba now?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Argentina Raises Golden Passport Price for Foreign Investors to $500,000",
+      "summary_en": "Argentina's government announced an increase in the cost of its citizenship-by-investment scheme from $350,000 to $500,000, while adding a legal residency requirement. Signed by Economy Minister Luis Caputo under President Javier Milei's administration, the programme also offers a route via purchasing $1m in non-interest-bearing seven-year government bonds.",
+      "why_en": "The measure aims to draw foreign capital to Argentina as the nation prepares to become the first in South America to introduce an investor passport framework.",
+      "sources": [
+        {
+          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Eleven-Year-Old Boy Enthroned as Mongolia's Highest-Ranking Buddhist Leader",
+      "summary_en": "An 11-year-old US-born boy, publicly identified as A. Altannar, was enthroned at Gandantegchinlen monastery in Ulaanbaatar as the 10th Jebtsundamba Khutuktu, the spiritual leader of Mongolian Buddhists. The formal enthronement followed earlier recognition by the Dalai Lama, prompting a warning from China against foreign interference.",
+      "why_en": "The ceremony resolves a longstanding succession for Mongolia's Buddhist faithful while testing sensitive geopolitical and trade ties between Ulaanbaatar and Beijing.",
+      "sources": [
+        {
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Finland Says Putin Apologised Over Cruise Missile Entering Finnish Airspace",
+      "summary_en": "Finnish President Alexander Stubb reported that Russian President Vladimir Putin apologised during a direct phone call after a cruise missile crossed into Finnish airspace. Putin attributed the incident to a technical malfunction, promised an investigation, and assured Helsinki it would not happen again after Finland downed the weapon.",
+      "why_en": "The rare formal apology from the Kremlin represents a direct diplomatic de-escalation along NATO's extended eastern frontier.",
+      "sources": [
+        {
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "UK Retailer Poundstretcher Files Administration Notice Putting 3,000 Jobs at Risk",
+      "summary_en": "British discount chain Poundstretcher filed a notice of intention to appoint administrators, securing a 10-day moratorium to negotiate a sale of its 300 stores. Shareholder Fortress Investment Group offered to write off the chain's debt as the business struggles with rising costs, weak household demand, and supply credit hurdles.",
+      "why_en": "The filing highlights ongoing turbulence in the British retail sector as discount chains face severe margin compression and cost-of-living fallout.",
+      "sources": [
+        {
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261230-morning/carousel_01.jpg",
+        "published/20261230-morning/carousel_02.jpg",
+        "published/20261230-morning/carousel_03.jpg",
+        "published/20261230-morning/carousel_04.jpg",
+        "published/20261230-morning/carousel_05.jpg",
+        "published/20261230-morning/carousel_06.jpg",
+        "published/20261230-morning/carousel_07.jpg"
+      ],
+      "caption": "This morning's briefing covers global fallout over US strikes in Cuba, Argentina's investor passport policy, Mongolia's new Buddhist leader, and European security developments. What are your perspectives on these stories?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Diplomacy #Economy #Business #InternationalRelations",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261230-morning/single_headline.jpg",
+      "caption": "Today's briefing examines diplomatic disputes at the UN over US strikes on Cuba, rare cross-border apologies in Europe, and notable economic updates. Share your thoughts on today's developments.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss\n\n#WorldNews #GlobalAffairs #Diplomacy #Economy #Business #InternationalRelations",
+      "alt_text": "English-only news graphic: US Defends Cuba Shipyard Strikes at UN Amid Broad International Condemnation"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
