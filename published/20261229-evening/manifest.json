@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-29",
+  "slot": "evening",
+  "run_id": "20261229-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-29T15:47:08.389539+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Cuba Cuts Ties with United States After Havana Military Strikes",
+      "summary_en": "Cuba has severed diplomatic relations with Washington after the United States launched strikes targeting a naval shipyard and military installations in Havana. Cuban President Miguel Diaz-Canel stated his government will resist aggression and reject concessions, while United States President Donald Trump said the operation targeted drone and missile capabilities threatening American security.",
+      "why_en": "The military action marks a sharp escalation in regional tensions, prompting international condemnation and triggering efforts by United States lawmakers to introduce war powers legislation to restrict further hostilities.",
+      "sources": [
+        {
+          "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Putin Acknowledges Russian Cruise Missile Incursion into Finnish Airspace",
+      "summary_en": "Russian President Vladimir Putin acknowledged Moscow's responsibility for a Kh-101 cruise missile that breached Finnish airspace before being intercepted by Finnish fighter jets. Speaking to state television, Putin stated that a technical malfunction caused the incident and confirmed he apologized to Finnish President Alexander Stubb during a bilateral phone call.",
+      "why_en": "The incident represents the first known downing of an aerial intruder over Finland since World War Two and has prompted calls from Helsinki and NATO allies for a comprehensive investigation.",
+      "sources": [
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "UN Warns of Regional Conflict as Fighting Spills Near Sudan-Ethiopia Border",
+      "summary_en": "United Nations officials warned of a growing risk of wider regional conflict following heavy fighting in Sudan's eastern Gedaref state near the Ethiopian border. Sudan recalled its ambassador to Ethiopia after alleging cross-border involvement by the Rapid Support Forces, an accusation denied by Addis Ababa, as thousands of civilians fled the border area.",
+      "why_en": "The escalating border tensions threaten to draw neighboring nations directly into Sudan's ongoing civil war and compound an already severe humanitarian crisis across the Horn of Africa.",
+      "sources": [
+        {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Sheikh Hasina's Attempted Return to Bangladesh Sparks Cross-Border Political Standoff",
+      "summary_en": "Ousted former Bangladeshi Prime Minister Sheikh Hasina attempted to re-enter Bangladesh at an Indian border crossing before returning to the Indian side when her entry was blocked. Hasina, who was sentenced to death in absentia and remains sought for extradition by Dhaka, used the high-profile border appearance to criticize the interim authorities.",
+      "why_en": "The standoff complicates diplomatic efforts between New Delhi and Dhaka while placing fresh domestic political pressure on Bangladesh's governing party following the mass uprising in 2024.",
+      "sources": [
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Four Killed in Commercial Plane Crash Near Airport in Southeastern Nigeria",
+      "summary_en": "Four crew members, including a Ukrainian pilot, died after an Embraer ERJ-145 aircraft operated by Nigerian carrier XEJet crashed while on approach to the airport in Owerri, Imo state. Aviation authorities reported that the aircraft was traveling from Abuja to pick up passengers when contact was lost, leaving the co-pilot as the sole survivor.",
+      "why_en": "The fatal crash has prompted full federal investigations into the flight's approach conditions, impacting safety assessments within Nigeria's commercial air transportation network.",
+      "sources": [
+        {
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261229-evening/carousel_01.jpg",
+        "published/20261229-evening/carousel_02.jpg",
+        "published/20261229-evening/carousel_03.jpg",
+        "published/20261229-evening/carousel_04.jpg",
+        "published/20261229-evening/carousel_05.jpg",
+        "published/20261229-evening/carousel_06.jpg",
+        "published/20261229-evening/carousel_07.jpg"
+      ],
+      "caption": "Here is your evening briefing for December 29, 2026, covering major developments in diplomacy, regional conflict, and security. Which issues are you following closely? Join the discussion.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Diplomacy #Security #Aviation",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261229-evening/single_headline.jpg",
+      "caption": "This evening's international briefing details United States strikes on Havana, cross-border tensions in the Horn of Africa, and key global security reports. Share your thoughts respectfully below.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Diplomacy #Security #Aviation",
+      "alt_text": "English-only news graphic: Cuba Cuts Ties with United States After Havana Military Strikes"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
