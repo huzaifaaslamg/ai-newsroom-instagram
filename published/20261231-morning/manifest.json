@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-31",
+  "slot": "morning",
+  "run_id": "20261231-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-31T02:16:22.207087+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Second Temporary Ukraine-Russia Ceasefire Begins Alongside Major Prisoner Exchange",
+      "summary_en": "A 48-hour ceasefire between Ukraine and Russia took effect on Wednesday night and is scheduled to last until the evening of January 1. Alongside the temporary truce, the first phase of a planned 1,400-person prisoner exchange took place in Belarus, with 700 men swapped and another 700 scheduled to follow.",
+      "why_en": "The truce is the second of three planned holiday pauses, providing brief humanitarian relief and prisoner repatriations even as long-term diplomatic resolution remains distant.",
+      "sources": [
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "POLITICS",
+      "headline_en": "Chuck Schumer Names John Fetterman to Powerful Senate Foreign Relations Committee",
+      "summary_en": "Incoming Senate Majority Leader Chuck Schumer named Senator John Fetterman to the Senate Foreign Relations Committee alongside 11 other Democrats as the party prepares to take control of the chamber. The appointment drew criticism from progressive lawmakers and advocacy groups who argue Fetterman's strong support for the Israeli government conflicts with shifting Democratic views.",
+      "why_en": "The assignment places an outspoken supporter of current foreign policy alignments on a key committee overseeing diplomatic affairs and foreign military assistance, highlighting internal party debates.",
+      "sources": [
+        {
+          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Google Discloses Theft of Advanced Gemini AI Code in Christmas Cyberattack",
+      "summary_en": "Google revealed that hackers breached a digital testing environment over Christmas and stole the underlying code for two of its frontier artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company stated that no customer data was accessed, products continue to run normally, and it is working with the FBI to identify the perpetrator.",
+      "why_en": "The incident marks a rare disclosed theft of proprietary model code from a leading artificial intelligence developer, highlighting cybersecurity vulnerabilities surrounding high-stakes intellectual property.",
+      "sources": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Snapchat Parent Agrees to $500 Million Settlement Over Teen Safety Concerns",
+      "summary_en": "Snap Inc. agreed to pay up to $500 million to resolve an investigation by 38 US attorneys general into allegations that Snapchat was designed to be addictive to minors. The agreement, scheduled to take effect in February 2027, obligates the platform to introduce daily screen-time limits, nighttime restrictions, cosmetic filter bans for minors, and expanded parental monitoring features.",
+      "why_en": "The agreement adds to mounting regulatory and legal pressure on major social media platforms to alter product design and enforce verifiable protections for younger audiences.",
+      "sources": [
+        {
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronauts Prepare for Complex Orbital Docking Tests on NASA Artemis III",
+      "summary_en": "Astronaut Luca Parmitano described ongoing preparations for NASA's Artemis III mission, during which four astronauts will travel to low Earth orbit to test docking procedures with two separate prototype lunar landers built by Blue Origin and SpaceX. The crew must validate overhauled spacecraft hardware and software alongside manual and automated docking systems.",
+      "why_en": "The orbital trial is a critical operational milestone required to demonstrate landing systems before astronauts attempt a return to the lunar surface on Artemis IV.",
+      "sources": [
+        {
+          "title": "'The space mission that's kept me awake at night'",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261231-morning/carousel_01.jpg",
+        "published/20261231-morning/carousel_02.jpg",
+        "published/20261231-morning/carousel_03.jpg",
+        "published/20261231-morning/carousel_04.jpg",
+        "published/20261231-morning/carousel_05.jpg",
+        "published/20261231-morning/carousel_06.jpg",
+        "published/20261231-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is the morning briefing for December 31, 2026, covering a holiday truce in Eastern Europe, key US Senate committee shifts, major tech settlements, cyber breaches, and spaceflight testing.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Ukraine #USPolitics #CyberSecurity #ArtificialIntelligence #TechNews #SpaceExploration",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261231-morning/single_headline.jpg",
+      "caption": "Today's briefing highlights a 48-hour ceasefire and prisoner exchange between Ukraine and Russia, US Senate committee appointments, a cyber intrusion targeting Google's AI models, Snap's child safety settlement, and Artemis III space mission preparations. Which development do you find most significant?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #Ukraine #USPolitics #CyberSecurity #ArtificialIntelligence #TechNews #SpaceExploration",
+      "alt_text": "English-only news graphic: Second Temporary Ukraine-Russia Ceasefire Begins Alongside Major Prisoner Exchange"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
