@@ -1,0 +1,121 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-30",
+  "slot": "evening",
+  "run_id": "20261230-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-30T15:35:21.570154+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Russian Strikes Cut Ukrainian Power and Trap Miners Ahead of Scheduled Truce",
+      "summary_en": "Strikes on Ukraine's energy network caused emergency power cuts across Kyiv and nine other regions, leaving 223 miners trapped underground in Kryvyi Rih amid local rescue efforts. The infrastructure damage occurred just hours before a scheduled 48-hour ceasefire brokered by the United States and a planned exchange of 700 prisoners of war.",
+      "why_en": "The disruption tests critical civilian infrastructure and regional stability immediately prior to an internationally negotiated diplomatic pause.",
+      "sources": [
+        {
+          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Google Reports Theft of Proprietary AI Code Following Holiday Cyber Breach",
+      "summary_en": "Google confirmed that an attacker breached a testing platform over Christmas and stole code for its Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models. The company stated that operational systems remain normal, no customer data was accessed, and federal investigators are working to trace the intrusion.",
+      "why_en": "This marks a rare publicly acknowledged theft of advanced proprietary model code from a major technology company amid rising concerns over artificial intelligence security.",
+      "sources": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "US Faces UN Security Council Backlash Over Airstrikes in Cuba",
+      "summary_en": "The United States faced sharp diplomatic criticism at an emergency United Nations Security Council session following airstrikes on a shipyard in Havana. While President Donald Trump stated that discussions with Cuban officials are continuing regularly, traditional European allies including France and the United Kingdom joined other member states in questioning the legality and justification of the operation.",
+      "why_en": "The confrontation highlights growing friction between Washington and key allies over military unilateralism in the Western Hemisphere.",
+      "sources": [
+        {
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SOCIETY",
+      "headline_en": "South Korea Records Zero Foreign Adoptions for First Time in Decades",
+      "summary_en": "South Korea is on course to end the year without sending a single child abroad for adoption, marking a milestone not seen in over 70 years. The decline follows official inquiries into historical adoption irregularities by private agencies and government reforms aimed at phasing out overseas adoptions by 2029.",
+      "why_en": "The transition represents a significant turning point in national social welfare policy for a country that previously accounted for tens of thousands of international adoptions.",
+      "sources": [
+        {
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronaut Details Complex Orbital Docking Preparations for NASA Artemis III Mission",
+      "summary_en": "Italian astronaut Luca Parmitano detailed preparations for NASA's Artemis III mission, which will involve flying four astronauts to low Earth orbit to conduct docking trials with two separate prototype lunar landers. The scheduled mission will test critical software, hardware modifications, and manual docking systems.",
+      "why_en": "The multi-vehicle orbital test serves as a foundational step toward verifying systems required for planned crewed landings on the lunar surface.",
+      "sources": [
+        {
+          "title": "'The space mission that's kept me awake at night'",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261230-evening/carousel_01.jpg",
+        "published/20261230-evening/carousel_02.jpg",
+        "published/20261230-evening/carousel_03.jpg",
+        "published/20261230-evening/carousel_04.jpg",
+        "published/20261230-evening/carousel_05.jpg",
+        "published/20261230-evening/carousel_06.jpg",
+        "published/20261230-evening/carousel_07.jpg"
+      ],
+      "caption": "This evening's briefing covers critical updates across international affairs, cyber security, diplomacy, social reform, and space exploration. What are your perspectives on today's developments?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Technology #Diplomacy #Energy #SpaceExploration #CurrentAffairs",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261230-evening/single_headline.jpg",
+      "caption": "An overview of key global headlines for December 30, 2026, from infrastructure impacts in Ukraine to international AI security and space exploration. Which issue do you find most significant?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #Technology #Diplomacy #Energy #SpaceExploration #CurrentAffairs",
+      "alt_text": "English-only news graphic: Russian Strikes Cut Ukrainian Power and Trap Miners Ahead of Scheduled Truce"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
