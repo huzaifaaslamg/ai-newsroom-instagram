@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2026-12-31",
+  "slot": "evening",
+  "run_id": "20261231-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2026-12-31T15:38:44.150517+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US Enacts Ban on Chinese Vehicles and Imposes Copper Import Tariffs",
+      "summary_en": "US President Donald Trump has signed the Connected Vehicle Security Act, prohibiting the import, manufacture, and sale of Chinese motor vehicles and related technology until at least 2042. Trump also signed a proclamation introducing 15 percent tariffs on refined copper imports starting 1 January, drawing sharp criticism from China's Foreign Ministry.",
+      "why_en": "The legislation and new tariffs mark a major escalation in US-China trade friction and will reshape international automotive manufacturing and raw material trade.",
+      "sources": [
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "Snap Agrees to 500-Million-Dollar US Settlement Over Teen Safety Features",
+      "summary_en": "Snap Inc. has agreed to pay up to $500 million to settle a multistate investigation by 38 US attorneys general into platform addiction and teenage wellbeing. Effective February 2027, the platform will implement 90-minute daily limits, nighttime restrictions, improved age checks, and enhanced parental visibility.",
+      "why_en": "The settlement accelerates the implementation of binding child safety and screen-time regulations across the tech sector following similar regulatory actions.",
+      "sources": [
+        {
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CLIMATE",
+      "headline_en": "California Rose Parade Postponed for First Time Amid Severe Winter Storm",
+      "summary_en": "Organisers have postponed California's Rose Parade for the first time in its 137-year history due to a powerful Pacific storm delivering torrential rain, strong winds, and heavy snow. The adverse conditions have caused power outages, flash flooding, and infrastructure damage across the state.",
+      "why_en": "The historic postponement reflects the severity of winter weather disruptions impacting public safety, transit, and holiday events across the US West Coast.",
+      "sources": [
+        {
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "England Coastal Path Reroutes Inland Due to Rising Sea Erosion",
+      "summary_en": "Multiple sections of the 2,689-mile King Charles III England Coast Path are being adjusted inland after coastal erosion, landslides, and storm damage affected dozens of sites. Managers are deploying statutory 'roll back' measures that allow trail paths to shift inland as coastlines recede without lengthy legal procedures.",
+      "why_en": "The project demonstrates how national infrastructure is actively adopting flexible planning mechanisms to adapt to sea-level rise and increasing storm frequency.",
+      "sources": [
+        {
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "CULTURE",
+      "headline_en": "Wallace and Gromit Creator Nick Park Knighted in New Year Honours",
+      "summary_en": "Wallace & Gromit creator Nick Park has received a knighthood in the UK New Year Honours list for services to animation, creative industries, and charity. The annual awards also recognised prominent campaigners, business leaders, and cultural figures, including dancer Shirley Ballas and whistleblower Maggie Oliver.",
+      "why_en": "The official honours highlight prominent artistic, social, and civic contributions that have influenced international creative industries and public advocacy.",
+      "sources": [
+        {
+          "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20261231-evening/carousel_01.jpg",
+        "published/20261231-evening/carousel_02.jpg",
+        "published/20261231-evening/carousel_03.jpg",
+        "published/20261231-evening/carousel_04.jpg",
+        "published/20261231-evening/carousel_05.jpg",
+        "published/20261231-evening/carousel_06.jpg",
+        "published/20261231-evening/carousel_07.jpg"
+      ],
+      "caption": "Here is your global briefing for 31 December 2026, reviewing significant developments in international trade, technology policy, extreme weather, and cultural honours. Which development do you find most notable as the year ends?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TradePolicy #TechNews #Climate #Environment #Culture #GlobalBriefing",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20261231-evening/single_headline.jpg",
+      "caption": "Today's briefing covers new US vehicle and copper trade rules, Snap's teen safety settlement, severe weather in California, coastal trail erosion in England, and the UK New Year Honours. Share your thoughts on today's stories.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #TradePolicy #TechNews #Climate #Environment #Culture #GlobalBriefing",
+      "alt_text": "English-only news graphic: US Enacts Ban on Chinese Vehicles and Imposes Copper Import Tariffs"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
