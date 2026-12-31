@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2027-01-01",
+  "slot": "morning",
+  "run_id": "20270101-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2027-01-01T02:20:45.402587+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "BUSINESS",
+      "headline_en": "United States bans Chinese car sales until 2042 under new law",
+      "summary_en": "US President Donald Trump has signed the bipartisan Connected Vehicle Security Act, prohibiting the import, manufacture, and sale of Chinese motor vehicles and connected technology until at least 2042. The legislation also applies to vehicles from Russia, Iran, and North Korea, while Trump additionally imposed new tariffs on refined copper imports. Beijing condemned the moves as protectionist, accusing Washington of weaponising economic and security issues.",
+      "why_en": "The sweeping legislation formally bars the world's largest automotive manufacturer from the American market for decades, marking a major escalation in global trade and technological competition.",
+      "sources": [
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Russia and Ukraine exchange 700 prisoners amid New Year truce",
+      "summary_en": "Russia and Ukraine exchanged 700 prisoners of war on the opening day of a 48-hour New Year ceasefire, completing their largest swap to date following US-mediated talks. While both sides reported a general decrease in frontline combat intensity, Ukrainian officials reported civilian casualties from scattered attacks, including a deadly drone strike in Kharkiv, and Moscow cited Ukrainian ceasefire violations.",
+      "why_en": "The swap and temporary truce offer brief diplomatic momentum and humanitarian relief, even as substantive disagreements maintain a high barrier to permanent peace.",
+      "sources": [
+        {
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Clashes in Pakistan leave 23 soldiers and 45 militants dead",
+      "summary_en": "Twenty-three Pakistani soldiers and 45 armed fighters were killed during fierce clashes across Balochistan and Khyber Pakhtunkhwa provinces, the military reported. The casualties included 18 soldiers killed when fighters used armed quadcopters to assault a border post in Noshki near Afghanistan, an attack claimed by the Baloch Liberation Army. Separate military operations in Khyber Pakhtunkhwa targeted Pakistan Taliban fighters.",
+      "why_en": "The clashes culminate Pakistan's deadliest year in over a decade, underscoring severe cross-border security challenges and evolving drone tactics by insurgent groups.",
+      "sources": [
+        {
+          "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Himalayan avalanche buries Kashmir village, killing at least 31 people",
+      "summary_en": "A massive avalanche struck GG Sheikh village in the remote Gurez valley of Indian-administered Kashmir, leaving at least 31 people dead and 25 others missing. Harsh weather, blocked roads, and heavy snow have prevented rescue helicopters from landing, forcing emergency teams and police to attempt rescue operations on foot amid fears that casualties could climb higher.",
+      "why_en": "The disaster has devastated an isolated mountain community and follows a series of lethal winter storms across the Himalayas, prompting a major emergency mobilisation.",
+      "sources": [
+        {
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Brazil's Lula omits Marina Silva from new cabinet lineup",
+      "summary_en": "Brazilian President Luiz Inacio Lula da Silva unveiled his cabinet ahead of his new term starting January 5, notably excluding prominent former environment minister Marina Silva. Lula appointed former Acre governor Jorge Viana to lead the environment portfolio, attributing Silva's omission to fatigue—an explanation Silva publicly rejected. The move follows pressure from powerful agribusiness and energy sectors facing a conservative legislature.",
+      "why_en": "The replacement of a globally recognized environmental figure signals a potential strategic pivot by Brazil's government toward conciliation with domestic industry and a right-leaning Congress.",
+      "sources": [
+        {
+          "title": "Lula excludes former environment minister from new cabinet",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20270101-morning/carousel_01.jpg",
+        "published/20270101-morning/carousel_02.jpg",
+        "published/20270101-morning/carousel_03.jpg",
+        "published/20270101-morning/carousel_04.jpg",
+        "published/20270101-morning/carousel_05.jpg",
+        "published/20270101-morning/carousel_06.jpg",
+        "published/20270101-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is the morning briefing for 1 January 2027: Washington enacts a sweeping ban on Chinese vehicles, hundreds of prisoners are swapped under a Ukraine truce, and fatal clashes and natural disasters hit Pakistan and Kashmir. What are your perspectives on these developments?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Economy #Diplomacy #Trade #Environment #BreakingNews",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20270101-morning/single_headline.jpg",
+      "caption": "Global news briefing for 1 January 2027: major US automotive bans, a Russia-Ukraine prisoner exchange, and vital updates from Pakistan, Kashmir, and Brazil. Share your thoughts below.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Economy #Diplomacy #Trade #Environment #BreakingNews",
+      "alt_text": "English-only news graphic: United States bans Chinese car sales until 2042 under new law"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
