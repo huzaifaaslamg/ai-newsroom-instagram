@@ -1,0 +1,114 @@
+{
+  "project": "AI Newsroom",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "run_id": "20270102-morning",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2027-01-02T02:40:49.751162+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "UN Peacekeepers Begin Phased Drawdown From Lebanon Following Mandate Expiration",
+      "summary_en": "The United Nations Interim Force in Lebanon has begun an orderly drawdown and phased withdrawal following the conclusion of its mandate. Peacekeepers will carry out a staged pullout scheduled for completion by the end of 2027 while maintaining transitional operations, including mine clearance support, naval assistance, and liaison duties with the Lebanese and Israeli militaries.",
+      "why_en": "Having served as a buffer force along the Blue Line since 1978, UNIFIL's planned exit alters long-standing peacekeeping structures in southern Lebanon amid persistent border security tensions.",
+      "sources": [
+        {
+          "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "US Hikes Tariffs on Canadian Vehicles and Auto Parts to 35 Percent",
+      "summary_en": "US President Donald Trump signed a proclamation raising tariffs on Canadian passenger vehicles and core automobile parts from 25% to 35%, taking effect in one week. Canadian Prime Minister Mark Carney criticized the move as unjustified and contrary to trade agreements, warning it will damage the integrated North American automotive sector.",
+      "why_en": "The tariff hike intensifies an ongoing cross-border trade dispute, threatening supply chains, manufacturing operations, and thousands of automotive jobs across North America.",
+      "sources": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Ethiopia Accuses External Parties of Exploiting War in Sudan",
+      "summary_en": "Ethiopian Prime Minister Abiy Ahmed issued a statement denying allegations of interference in Sudan's civil war and accusing unnamed external actors of using the conflict to target Ethiopia. Abiy also criticized Egyptian regional diplomacy while reiterating calls for peaceful bilateral dialogue and respect for national sovereignty.",
+      "why_en": "Accusations of cross-border involvement along the Sudan-Ethiopia frontier, combined with unresolved disputes over Nile waters, heighten diplomatic and security strains in northeast Africa.",
+      "sources": [
+        {
+          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+          "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ENVIRONMENT",
+      "headline_en": "Severe Storm and Tornado Force First Rose Bowl Postponement in History",
+      "summary_en": "A powerful winter storm carrying intense rain, flash flooding, and a confirmed tornado in Altadena prompted organizers to postpone the Rose Bowl football game and Rose Parade to Saturday. The National Weather Service maintained flood watches and high-risk warnings across Southern California as emergency crews managed road closures and local evacuations.",
+      "why_en": "The postponement marks the first weather-related rescheduling in the events' 137-year history, reflecting unusually severe and disruptive atmospheric conditions across the Los Angeles metropolitan region.",
+      "sources": [
+        {
+          "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Energy Bills Jump 26 Percent Under New Ofgem Price Cap",
+      "summary_en": "Domestic energy costs in England, Scotland, and Wales increased by 26% as energy regulator Ofgem's latest price cap came into force, driven higher by wholesale gas markets. The British government began offering one-off 100-pound relief payments to eligible households, though debt advice organizations warned that winter arrears remain high.",
+      "why_en": "The steep rise adds immediate financial strain to household budgets during the coldest months of the year, amplifying broader cost-of-living concerns.",
+      "sources": [
+        {
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Energy bills are soaring - here are four things you can do",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20270102-morning/carousel_01.jpg",
+        "published/20270102-morning/carousel_02.jpg",
+        "published/20270102-morning/carousel_03.jpg",
+        "published/20270102-morning/carousel_04.jpg",
+        "published/20270102-morning/carousel_05.jpg",
+        "published/20270102-morning/carousel_06.jpg",
+        "published/20270102-morning/carousel_07.jpg"
+      ],
+      "caption": "Here is the global morning briefing for 2 January 2027, covering the UN peacekeeping drawdown in Lebanon, new US auto tariffs on Canada, regional tensions in the Horn of Africa, record California storm disruptions, and higher UK energy prices. Share your thoughts on today's developments.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Trade #MiddleEast #Energy #Weather",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20270102-morning/single_headline.jpg",
+      "caption": "A summary of key international headlines for 2 January 2027: UNIFIL begins its withdrawal from Lebanon, US tariffs rise on Canadian vehicles, Ethiopia addresses regional tensions, severe weather hits Southern California, and UK energy caps increase.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #Trade #MiddleEast #Energy #Weather",
+      "alt_text": "English-only news graphic: UN Peacekeepers Begin Phased Drawdown From Lebanon Following Mandate Expiration"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
