@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2027-01-01",
+  "slot": "evening",
+  "run_id": "20270101-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2027-01-01T15:55:25.461321+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "Cuba Signals Openness to US Talks Following Strikes and New Sanctions",
+      "summary_en": "Cuban Deputy Foreign Minister Carlos Fernandez de Cossio stated that Havana remains open to structured and responsible dialogue with the United States if international law is respected. The comments follow a recent US strike on a Havana naval shipyard and President Donald Trump's directive invoking the 1954 Communist Control Act to target domestic entities linked to Cuba's government.",
+      "why_en": "The developments mark the sharpest confrontation between Washington and Havana in decades, carrying critical implications for regional security, diplomacy, and international legal norms.",
+      "sources": [
+        {
+          "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+          "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "HEALTH",
+      "headline_en": "UK Enacts Lifelong Ban on Tobacco Sales to Future Generations",
+      "summary_en": "A landmark British law took effect on New Year's Day, prohibiting the sale of tobacco products to anyone born on or after January 1, 2009. The measure progressively raises the legal purchasing age each year to foster a smoke-free generation, aiming to prevent hundreds of thousands of smoking-related illnesses.",
+      "why_en": "The statute makes the UK the first European nation to establish a permanent generational smoking ban, establishing a major global precedent for long-term preventative health policy.",
+      "sources": [
+        {
+          "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Lifelong smoking ban for under-18s starts in UK",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "BUSINESS",
+      "headline_en": "Trump Escalates Trade Dispute by Raising Tariffs on Canadian Vehicles",
+      "summary_en": "US President Donald Trump signed a proclamation hiking tariffs on Canadian passenger vehicles and key automobile parts from 25% to 35%, effective in one week. Canadian Prime Minister Mark Carney condemned the decision as unjustified and a violation of trade pacts, cautioning that it threatens thousands of automotive jobs across North America.",
+      "why_en": "The tariff increase deepens cross-border trade tensions and threatens to disrupt deeply integrated automotive supply chains and manufacturing operations across the United States, Canada, and Mexico.",
+      "sources": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "TECHNOLOGY",
+      "headline_en": "United States Bans Chinese Cars and Connected Automotive Technology Until 2042",
+      "summary_en": "President Donald Trump signed the Connected Vehicle Security Act into law, barring the import, manufacture, and sale of Chinese motor vehicles and connected technology in the US until 2042. Bipartisan lawmakers cited national security and domestic industrial protection, while Beijing denounced the measure as protectionist weaponization of trade rules.",
+      "why_en": "The legislation legally isolates the American market from the world's leading electric vehicle producers for decades, accelerating economic decoupling and altering global clean-tech trade.",
+      "sources": [
+        {
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Energy Bills Rise 26 Percent as Regulatory Cap Takes Effect",
+      "summary_en": "Millions of households in England, Scotland, and Wales face higher utility costs after regulator Ofgem's new price cap took effect, lifting domestic energy prices on variable tariffs by 26%. Higher wholesale gas prices linked to the Middle East conflict caused the rise, prompting charity warnings about household debt despite scheduled one-off government relief payments.",
+      "why_en": "The sharp increase compounds cost-of-living pressures during the winter season and poses persistent challenges for household finances and central bank interest rate management.",
+      "sources": [
+        {
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20270101-evening/carousel_01.jpg",
+        "published/20270101-evening/carousel_02.jpg",
+        "published/20270101-evening/carousel_03.jpg",
+        "published/20270101-evening/carousel_04.jpg",
+        "published/20270101-evening/carousel_05.jpg",
+        "published/20270101-evening/carousel_06.jpg",
+        "published/20270101-evening/carousel_07.jpg"
+      ],
+      "caption": "Today's briefing covers shifting US-Cuba diplomatic dynamics, the UK's historic generational tobacco ban, heightened US tariffs on Canadian cars, a new American ban on Chinese vehicles, and rising UK household energy caps. What are your perspectives on these policy decisions?\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #TradePolicy #PublicHealth #EnergyCrisis #InternationalRelations",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20270101-evening/single_headline.jpg",
+      "caption": "Our global briefing for January 1, 2027, reviews key developments in international relations, major trade policy shifts across North America, and landmark public health legislation. Share your thoughts on today's stories.\n\nSources:\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalAffairs #TradePolicy #PublicHealth #EnergyCrisis #InternationalRelations",
+      "alt_text": "English-only news graphic: Cuba Signals Openness to US Talks Following Strikes and New Sanctions"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
