@@ -1,0 +1,128 @@
+{
+  "project": "AI Newsroom",
+  "date": "2027-01-02",
+  "slot": "evening",
+  "run_id": "20270102-evening",
+  "timezone": "Asia/Karachi",
+  "generated_at": "2027-01-02T15:11:53.931241+05:00",
+  "model": "gemini-3.8-flash",
+  "stories": [
+    {
+      "category": "WORLD",
+      "headline_en": "US and Israel Strike Iran, Reigniting Conflict as Tehran Retaliates",
+      "summary_en": "The United States and Israel launched widespread aerial and missile strikes across Iran, targeting military installations, air defense systems, and leadership infrastructure, including dropping a Massive Ordnance Air Blast munition on Farsi Island. Iranian forces responded within minutes by firing missiles and drones targeting locations across the region.",
+      "why_en": "The mutual military strikes mark a severe resumption of combat operations, disrupting Middle Eastern stability and threatening broader regional conflict.",
+      "sources": [
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Iran pledges military response after new US-Israel attacks on key officials",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        },
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "WORLD",
+      "headline_en": "Lebanon's President Warns Country Cannot Enter New Regional Confrontation",
+      "summary_en": "Lebanese President Joseph Aoun warned that Lebanon must avoid being drawn into the expanding military confrontation involving the US, Israel, and Iran. He urged national unity and stated that the country must uphold independent decision-making rather than pay the price for foreign conflicts.",
+      "why_en": "Lebanon is navigating fragile domestic conditions and seeks to prevent renewed fighting within its borders amid heightened regional hostilities.",
+      "sources": [
+        {
+          "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+          "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+          "date": "",
+          "domain": "www.aljazeera.com",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "ECONOMY",
+      "headline_en": "UK Household Energy Bills Jump Twenty-Six Percent as Price Cap Rises",
+      "summary_en": "Domestic energy bills for millions of households in England, Scotland, and Wales increased by 26% as regulator Ofgem's new price cap took effect. The rise reflects surging wholesale gas costs linked to the conflict involving Iran, prompting the government to issue one-off relief payments.",
+      "why_en": "Higher utility charges increase cost-of-living burdens on consumers during the coldest winter months, raising debt levels and household financial stress.",
+      "sources": [
+        {
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        },
+        {
+          "title": "Energy bills are soaring - here are four things you can do",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SPORTS",
+      "headline_en": "Rose Bowl Postponed for First Time Ever Following Severe California Storm",
+      "summary_en": "Organisers postponed the Rose Bowl college football game and the Rose Parade until Saturday after severe winter storms brought heavy rainfall, flash floods, and a tornado to Los Angeles County. The decision marks the first weather-related postponement in the events' century-long history.",
+      "why_en": "The delay halts one of the most prominent American sports and cultural traditions, reflecting the extreme impact of severe weather in Southern California.",
+      "sources": [
+        {
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    },
+    {
+      "category": "SCIENCE",
+      "headline_en": "Astronomers Highlight Major Celestial Events to Watch Across 2027",
+      "summary_en": "Skywatchers have a series of notable astronomical events to anticipate in 2027, headlined by an August total solar eclipse spanning southern Spain, northern Africa, and the Middle East. Other upcoming celestial highlights include a February penumbral lunar eclipse, elevated Perseid meteor activity, and a lunar occultation.",
+      "why_en": "The August event will deliver the longest total solar eclipse since 2009, offering rare observational opportunities for researchers and the public.",
+      "sources": [
+        {
+          "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+          "date": "",
+          "domain": "www.bbc.co.uk",
+          "source_country": ""
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "carousel": {
+      "files": [
+        "published/20270102-evening/carousel_01.jpg",
+        "published/20270102-evening/carousel_02.jpg",
+        "published/20270102-evening/carousel_03.jpg",
+        "published/20270102-evening/carousel_04.jpg",
+        "published/20270102-evening/carousel_05.jpg",
+        "published/20270102-evening/carousel_06.jpg",
+        "published/20270102-evening/carousel_07.jpg"
+      ],
+      "caption": "Our evening global briefing covers renewed military strikes in the Middle East, calls for Lebanese neutrality, rising UK utility costs, weather disruptions to the Rose Bowl, and 2027's celestial calendar. Which story stands out most to you?\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #MiddleEast #EnergyBills #RoseBowl #Astronomy #ScienceNews",
+      "alt_text": "English-only global news carousel with headlines and summaries."
+    },
+    "single": {
+      "file": "published/20270102-evening/single_headline.jpg",
+      "caption": "Today's briefing examines major US-Israel strikes on Iran and regional retaliation, economic impacts from rising energy prices, and severe weather halting historic events.\n\nSources:\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss\n• www.aljazeera.com: https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss\n• www.bbc.co.uk: https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss\n\n#WorldNews #GlobalBriefing #MiddleEast #EnergyBills #RoseBowl #Astronomy #ScienceNews",
+      "alt_text": "English-only news graphic: US and Israel Strike Iran, Reigniting Conflict as Tehran Retaliates"
+    }
+  },
+  "publishing_note": "Preview assets only until Instagram publishing is enabled."
+}
